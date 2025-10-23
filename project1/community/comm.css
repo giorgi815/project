@@ -1,0 +1,1508 @@
+.main1 {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  background-image: url(/imgs/1003890.webp);
+  background-size: cover;
+  overflow: hidden;
+}
+.main1 .comprnt {
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+  height: 330px;
+}
+.main1 .comprnt .commain {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+}
+.main1 .comprnt .commain .title {
+  font-size: 26px;
+  text-align: left;
+  color: rgb(255, 255, 255);
+  font-family: Arial, Sans-Serif;
+}
+.main1 .comprnt .commain .subtitle {
+  font-size: 17px;
+  color: #9099a1;
+  font-family: Arial, Sans-Serif;
+}
+.main1 .comprnt .commain .commbox {
+  display: flex;
+  width: 986px;
+  gap: 5px;
+}
+.main1 .comprnt .commain .commbox .home {
+  display: flex;
+  width: 69%;
+  height: 220px;
+  background-color: rgba(27, 40, 56, 0.8901960784);
+  border: 1px solid transparent;
+  padding: 10px;
+  font-family: Arial, Sans-Serif;
+  font-size: 13px;
+  gap: 20px;
+}
+.main1 .comprnt .commain .commbox .home .left {
+  display: flex;
+  flex-direction: column;
+  width: 45%;
+  gap: 15px;
+  color: white;
+}
+.main1 .comprnt .commain .commbox .home .left span {
+  width: 100%;
+}
+.main1 .comprnt .commain .commbox .home .left .btns a {
+  border-radius: 2px;
+  border: none;
+  padding: 1px;
+  width: 80px;
+  height: 32px;
+  line-height: 28px;
+  font-size: 15px;
+  text-align: center;
+  display: inline-block;
+  cursor: pointer;
+  text-decoration: none !important;
+  color: #D2E885 !important;
+  background: #a4d007;
+  background: linear-gradient(to bottom, #a4d007 5%, #536904 95%);
+}
+.main1 .comprnt .commain .commbox .home .left .btns a:nth-child(2) {
+  width: 100px;
+}
+.main1 .comprnt .commain .commbox .home .right {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 50%;
+}
+.main1 .comprnt .commain .commbox .home .right .righthdr {
+  color: #8f98a0;
+  font-size: 11px;
+  text-transform: uppercase;
+}
+.main1 .comprnt .commain .commbox .home .right .apphub {
+  display: flex;
+  gap: 5px;
+}
+.main1 .comprnt .commain .commbox .home .right .apphub .img1 {
+  background-image: url(/imgs/rusticon.png);
+  width: 28px;
+  height: 28px;
+  background-position: center;
+  background-size: cover;
+}
+.main1 .comprnt .commain .commbox .home .right .apphub .img2 {
+  background-image: url(/imgs/counter\ icon.jpg);
+  width: 28px;
+  height: 28px;
+  background-position: center;
+  background-size: cover;
+}
+.main1 .comprnt .commain .commbox .home .right .apphub .img3 {
+  background-image: url(/imgs/2ndicon.jpg);
+  width: 28px;
+  height: 28px;
+  background-position: center;
+  background-size: cover;
+}
+.main1 .comprnt .commain .commbox .home .right .apphub .img4 {
+  background-image: url(/imgs/icon4.jpg);
+  width: 28px;
+  height: 28px;
+  background-position: center;
+  background-size: cover;
+}
+.main1 .comprnt .commain .commbox .home .right .apphub .appname {
+  display: flex;
+}
+.main1 .comprnt .commain .commbox .home .right .apphub .appname .name a {
+  color: white;
+}
+.main1 .comprnt .commain .commbox .home .right .apphub .appname .name a:hover {
+  text-decoration: underline !important;
+}
+.main1 .comprnt .commain .commbox .home .right .apphub .appname .name .item {
+  color: #2f89bc;
+  font-size: 13px;
+}
+.main1 .comprnt .commain .commbox .home .link a {
+  color: white;
+  text-decoration: underline !important;
+}
+.main1 .comprnt .commain .commbox .searchbox {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 32%;
+  height: 100%;
+  height: 220px;
+  background-color: rgba(27, 40, 56, 0.8901960784);
+  border: 1px solid transparent;
+}
+.main1 .comprnt .commain .commbox .searchbox .boxcont {
+  width: 90%;
+  height: 90%;
+}
+.main1 .comprnt .commain .commbox .searchbox .boxcont .up {
+  position: relative;
+}
+.main1 .comprnt .commain .commbox .searchbox .boxcont .up .searchtitle {
+  font-size: 11px;
+  color: #8f98a0;
+  text-transform: uppercase;
+  padding-bottom: 5px;
+  font-family: "Motiva Sans", Sans-serif;
+}
+.main1 .comprnt .commain .commbox .searchbox .boxcont .up input {
+  height: 30px;
+  width: 100%;
+  margin-top: 5px;
+  background-color: #2a3f5a;
+  border: 1px solid #000;
+  border-radius: 3px;
+  box-shadow: 1px 1px 0 #45556c;
+  color: #fff;
+  padding: 5px;
+}
+.main1 .comprnt .commain .commbox .searchbox .boxcont .up button {
+  position: absolute;
+  right: 1px;
+  bottom: 2px;
+  border: none;
+  background-color: #2a3f5a;
+  background-repeat: no-repeat;
+  background-image: url(/imgs/searchbox_workshop_submit.gif);
+}
+.main1 .comprnt .commain .commbox .searchbox .boxcont .contline {
+  width: 100%;
+  height: 1px;
+  border-top: 1px solid #000000;
+  background-color: #333333;
+  margin: 35px 0;
+}
+.main1 .comprnt .commain .commbox .searchbox .boxcont .down {
+  position: relative;
+}
+.main1 .comprnt .commain .commbox .searchbox .boxcont .down .searchtitle {
+  font-size: 11px;
+  color: #8f98a0;
+  text-transform: uppercase;
+  padding-bottom: 5px;
+  font-family: "Motiva Sans", Sans-serif;
+}
+.main1 .comprnt .commain .commbox .searchbox .boxcont .down input {
+  height: 30px;
+  width: 100%;
+  margin-top: 5px;
+  background-color: #2a3f5a;
+  border: 1px solid #000;
+  border-radius: 3px;
+  box-shadow: 1px 1px 0 #45556c;
+  color: #fff;
+  padding: 5px;
+}
+.main1 .comprnt .commain .commbox .searchbox .boxcont .down button {
+  position: absolute;
+  right: 1px;
+  bottom: 2px;
+  border: none;
+  background-color: #2a3f5a;
+  background-repeat: no-repeat;
+  background-image: url(/imgs/searchbox_workshop_submit.gif);
+}
+.main1 .comtabscont {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  flex-direction: column;
+  gap: 10px;
+  border-bottom: 40px solid transparent;
+}
+.main1 .comtabscont .respcom1 {
+  display: none;
+}
+.main1 .comtabscont .communitytabs {
+  display: flex;
+  width: 980px;
+  height: 28px;
+  line-height: 31px;
+  padding: 0px 10px;
+  margin-right: 2px;
+  text-decoration: none;
+  border-radius: 2px;
+  border-bottom-left-radius: 0px;
+  border-bottom-right-radius: 0px;
+}
+.main1 .comtabscont .communitytabs a {
+  font-size: 13px;
+  font-family: "Motiva Sans", Sans-serif;
+  color: white;
+  text-align: center;
+  width: 90px;
+}
+.main1 .comtabscont .communitytabs a:nth-child(1) {
+  width: 60px;
+}
+.main1 .comtabscont .communitytabs a:hover {
+  background: linear-gradient(to bottom, #67c1f5 5%, #417a9b 95%);
+  border-radius: 2px;
+}
+.main1 .comtabscont .tabline {
+  height: 5px;
+  width: 980px;
+  border-bottom: 5px solid #0d121a;
+}
+.main1 .btns1 {
+  display: flex;
+  justify-content: end;
+  width: 980px;
+}
+.main1 .btns1 .btnsbox {
+  display: flex;
+  gap: 10px;
+}
+.main1 .btns1 .btnsbox span:nth-child(1) {
+  color: gray;
+  font-family: "Motiva Sans", Sans-serif;
+  font-size: 14px;
+  padding: 2px 0px;
+}
+.main1 .btns1 .btnsbox span:nth-child(2) {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Motiva Sans", Sans-serif;
+  background-image: linear-gradient(rgb(47, 137, 188) 5%, rgb(23, 67, 92) 95%);
+  color: rgb(164, 215, 245);
+  border: 1px;
+  width: 120px;
+  height: 21px;
+  border-radius: 2px;
+  font-size: 12px;
+  cursor: pointer;
+  border-color: rgb(164, 215, 245);
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.75) inset, -2px -2px 5px rgba(150, 150, 150, 0.452) inset;
+  background: linear-gradient(to bottom, rgb(47, 137, 188) 5%, rgb(23, 67, 92) 95%);
+}
+.main1 .btns1 .btnsbox span:nth-child(3) {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Motiva Sans", Sans-serif;
+  background-image: linear-gradient(rgb(43, 43, 43) 5%, rgb(32, 32, 32) 95%);
+  color: rgb(255, 255, 255);
+  border: 1px;
+  width: 120px;
+  height: 21px;
+  border-radius: 2px;
+  font-size: 12px;
+  cursor: pointer;
+  border-color: rgb(8, 13, 15);
+  box-shadow: inset 0 1px 1px #434343;
+}
+.main1 .comhub1 {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  overflow: hidden;
+}
+.main1 .comhub1 .comhub2 {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  width: 980px;
+  gap: 5px;
+}
+.main1 .comhub1 .comhub2 .box1 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 492px;
+  height: 347px;
+  overflow: hidden;
+  background-color: #0d131b;
+  cursor: pointer;
+}
+.main1 .comhub1 .comhub2 .box1 .pic {
+  background-image: url(/imgs/rust\ donwload1.jpg);
+  background-position: center;
+  background-size: cover;
+  width: 100%;
+  height: 100%;
+}
+.main1 .comhub1 .comhub2 .box1 .maindown {
+  height: 120px;
+}
+.main1 .comhub1 .comhub2 .box1 .maindown .downdown {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 10%;
+  height: 40%;
+}
+.main1 .comhub1 .comhub2 .box1 .maindown .downdown span {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #636363;
+  font-size: 13px;
+}
+.main1 .comhub1 .comhub2 .box1 .maindown .down {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  height: 50px;
+  padding: 5px;
+}
+.main1 .comhub1 .comhub2 .box1 .maindown .down .left {
+  display: flex;
+  gap: 5px;
+}
+.main1 .comhub1 .comhub2 .box1 .maindown .down .left .leftbox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid transparent;
+  border-radius: 2px;
+  background: rgba(0, 0, 0, 0.4);
+  width: 25px;
+  height: 25px;
+}
+.main1 .comhub1 .comhub2 .box1 .maindown .down .left .leftbox i {
+  color: white;
+}
+.main1 .comhub1 .comhub2 .box1 .maindown .down .left .boxleft {
+  display: flex;
+  gap: 2px;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid transparent;
+  border-radius: 2px;
+  width: 60px;
+  height: 25px;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.4);
+}
+.main1 .comhub1 .comhub2 .box1 .maindown .down .left .boxleft .svg {
+  background-image: url(/imgs/award_icon.svg);
+  width: 13px;
+  height: 21px;
+}
+.main1 .comhub1 .comhub2 .box1 .maindown .down .boxright {
+  display: flex;
+  width: 120px;
+  height: 25px;
+  gap: 5px;
+}
+.main1 .comhub1 .comhub2 .box1 .maindown .down .boxright .rightbox {
+  display: flex;
+  color: rgb(124, 197, 251);
+}
+.main1 .comhub1 .comhub2 .box1 .maindown .down .boxright .rightbox span {
+  font-size: 15px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: rgb(124, 197, 251);
+}
+.main1 .comhub1 .comhub2 .box1 .maindown .down .boxright .rightbox .rightboxpic {
+  background-image: url(/imgs/icon_thumbsup.png);
+  background-repeat: no-repeat;
+  width: 20px;
+  height: 20px;
+  color: rgb(124, 197, 251);
+}
+.main1 .comhub1 .comhub2 .box1 .maindown .down .boxright .awardbox {
+  display: flex;
+  gap: 5px;
+}
+.main1 .comhub1 .comhub2 .box1 .maindown .down .boxright .awardbox span {
+  font-size: 15px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: rgb(124, 197, 251);
+  line-height: 20px;
+}
+.main1 .comhub1 .comhub2 .box1 .maindown .down .boxright .boxcom {
+  display: flex;
+  color: #969696;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.main1 .comhub1 .comhub2 .box1 .maindown .down .boxright .boxcom .boxcompic {
+  background-image: url(/imgs/comment_quoteicon.png);
+  width: 16px;
+  height: 16px;
+}
+.main1 .comhub1 .comhub2 .box1 .maindown .downline {
+  border-top: 1px solid;
+  color: rgb(99, 99, 99);
+  width: 100%;
+  height: 1px;
+}
+.main1 .comhub1 .comhub2 .box2 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 482px;
+  height: 347px;
+  overflow: hidden;
+  background-color: #0d131b;
+  cursor: pointer;
+}
+.main1 .comhub1 .comhub2 .box2 .pic {
+  background-image: url(/imgs/download\ bg3.jpg);
+  background-position: center;
+  background-size: cover;
+  width: 100%;
+  height: 100%;
+}
+.main1 .comhub1 .comhub2 .box2 .maindown {
+  height: 120px;
+}
+.main1 .comhub1 .comhub2 .box2 .maindown .downdown {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20%;
+  height: 40%;
+}
+.main1 .comhub1 .comhub2 .box2 .maindown .downdown span {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #636363;
+  font-size: 13px;
+}
+.main1 .comhub1 .comhub2 .box2 .maindown .down {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  height: 50px;
+  padding: 5px;
+}
+.main1 .comhub1 .comhub2 .box2 .maindown .down .left {
+  display: flex;
+  gap: 5px;
+}
+.main1 .comhub1 .comhub2 .box2 .maindown .down .left .leftbox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid transparent;
+  border-radius: 2px;
+  background: rgba(0, 0, 0, 0.4);
+  width: 25px;
+  height: 25px;
+}
+.main1 .comhub1 .comhub2 .box2 .maindown .down .left .leftbox i {
+  color: white;
+}
+.main1 .comhub1 .comhub2 .box2 .maindown .down .left .boxleft {
+  display: flex;
+  gap: 2px;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid transparent;
+  border-radius: 2px;
+  width: 60px;
+  height: 25px;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.4);
+}
+.main1 .comhub1 .comhub2 .box2 .maindown .down .left .boxleft .svg {
+  background-image: url(/imgs/award_icon.svg);
+  width: 13px;
+  height: 21px;
+}
+.main1 .comhub1 .comhub2 .box2 .maindown .down .boxright {
+  display: flex;
+  width: 120px;
+  height: 25px;
+  gap: 5px;
+}
+.main1 .comhub1 .comhub2 .box2 .maindown .down .boxright .rightbox {
+  display: flex;
+  color: rgb(124, 197, 251);
+}
+.main1 .comhub1 .comhub2 .box2 .maindown .down .boxright .rightbox span {
+  font-size: 15px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: rgb(124, 197, 251);
+}
+.main1 .comhub1 .comhub2 .box2 .maindown .down .boxright .rightbox .rightboxpic {
+  background-image: url(/imgs/icon_thumbsup.png);
+  background-repeat: no-repeat;
+  width: 20px;
+  height: 20px;
+  color: rgb(124, 197, 251);
+}
+.main1 .comhub1 .comhub2 .box2 .maindown .down .boxright .awardbox {
+  display: flex;
+  gap: 5px;
+}
+.main1 .comhub1 .comhub2 .box2 .maindown .down .boxright .awardbox span {
+  font-size: 15px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: rgb(124, 197, 251);
+  line-height: 20px;
+}
+.main1 .comhub1 .comhub2 .box2 .maindown .down .boxright .boxcom {
+  display: flex;
+  color: #969696;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.main1 .comhub1 .comhub2 .box2 .maindown .down .boxright .boxcom .boxcompic {
+  background-image: url(/imgs/comment_quoteicon.png);
+  width: 16px;
+  height: 16px;
+}
+.main1 .comhub1 .comhub2 .box2 .maindown .downline {
+  border-top: 1px solid;
+  color: rgb(99, 99, 99);
+  width: 100%;
+  height: 1px;
+}
+.main1 .comhub1 .comhub2 .box3 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 316px;
+  height: 347px;
+  overflow: hidden;
+  background-color: #0d131b;
+  cursor: pointer;
+}
+.main1 .comhub1 .comhub2 .box3 .pic {
+  background-image: url(/imgs/download\ sc2.jpg);
+  background-position: center;
+  background-size: cover;
+  width: 100%;
+  height: 100%;
+}
+.main1 .comhub1 .comhub2 .box3 .maindown {
+  height: 120px;
+}
+.main1 .comhub1 .comhub2 .box3 .maindown .downdown {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 10%;
+  height: 40%;
+}
+.main1 .comhub1 .comhub2 .box3 .maindown .downdown span {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #636363;
+  font-size: 13px;
+}
+.main1 .comhub1 .comhub2 .box3 .maindown .down {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  height: 50px;
+  padding: 5px;
+}
+.main1 .comhub1 .comhub2 .box3 .maindown .down .left {
+  display: flex;
+  gap: 5px;
+}
+.main1 .comhub1 .comhub2 .box3 .maindown .down .left .leftbox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid transparent;
+  border-radius: 2px;
+  background: rgba(0, 0, 0, 0.4);
+  width: 25px;
+  height: 25px;
+}
+.main1 .comhub1 .comhub2 .box3 .maindown .down .left .leftbox i {
+  color: white;
+}
+.main1 .comhub1 .comhub2 .box3 .maindown .down .left .boxleft {
+  display: flex;
+  gap: 2px;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid transparent;
+  border-radius: 2px;
+  width: 60px;
+  height: 25px;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.4);
+}
+.main1 .comhub1 .comhub2 .box3 .maindown .down .left .boxleft .svg {
+  background-image: url(/imgs/award_icon.svg);
+  width: 13px;
+  height: 21px;
+}
+.main1 .comhub1 .comhub2 .box3 .maindown .down .boxright {
+  display: flex;
+  width: 120px;
+  height: 25px;
+  gap: 5px;
+}
+.main1 .comhub1 .comhub2 .box3 .maindown .down .boxright .rightbox {
+  display: flex;
+  color: rgb(124, 197, 251);
+}
+.main1 .comhub1 .comhub2 .box3 .maindown .down .boxright .rightbox span {
+  font-size: 15px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: rgb(124, 197, 251);
+}
+.main1 .comhub1 .comhub2 .box3 .maindown .down .boxright .rightbox .rightboxpic {
+  background-image: url(/imgs/icon_thumbsup.png);
+  background-repeat: no-repeat;
+  width: 20px;
+  height: 20px;
+  color: rgb(124, 197, 251);
+}
+.main1 .comhub1 .comhub2 .box3 .maindown .down .boxright .awardbox {
+  display: flex;
+  gap: 5px;
+}
+.main1 .comhub1 .comhub2 .box3 .maindown .down .boxright .awardbox span {
+  font-size: 15px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: rgb(124, 197, 251);
+  line-height: 20px;
+}
+.main1 .comhub1 .comhub2 .box3 .maindown .down .boxright .boxcom {
+  display: flex;
+  color: #969696;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.main1 .comhub1 .comhub2 .box3 .maindown .down .boxright .boxcom .boxcompic {
+  background-image: url(/imgs/comment_quoteicon.png);
+  width: 16px;
+  height: 16px;
+}
+.main1 .comhub1 .comhub2 .box3 .maindown .downline {
+  border-top: 1px solid;
+  color: rgb(99, 99, 99);
+  width: 100%;
+  height: 1px;
+}
+.main1 .comhub1 .comhub2 .box4 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 326px;
+  height: 347px;
+  overflow: hidden;
+  background-color: #0d131b;
+  cursor: pointer;
+}
+.main1 .comhub1 .comhub2 .box4 .pic {
+  background-image: url(/imgs/download\ left4dead.jpg);
+  background-position: center;
+  background-size: cover;
+  width: 100%;
+  height: 100%;
+}
+.main1 .comhub1 .comhub2 .box4 .maindown {
+  height: 120px;
+}
+.main1 .comhub1 .comhub2 .box4 .maindown .downdown {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 25%;
+  height: 40%;
+}
+.main1 .comhub1 .comhub2 .box4 .maindown .downdown span {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #636363;
+  font-size: 13px;
+}
+.main1 .comhub1 .comhub2 .box4 .maindown .down {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  height: 50px;
+  padding: 5px;
+}
+.main1 .comhub1 .comhub2 .box4 .maindown .down .left {
+  display: flex;
+  gap: 5px;
+}
+.main1 .comhub1 .comhub2 .box4 .maindown .down .left .leftbox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid transparent;
+  border-radius: 2px;
+  background: rgba(0, 0, 0, 0.4);
+  width: 25px;
+  height: 25px;
+}
+.main1 .comhub1 .comhub2 .box4 .maindown .down .left .leftbox i {
+  color: white;
+}
+.main1 .comhub1 .comhub2 .box4 .maindown .down .left .boxleft {
+  display: flex;
+  gap: 2px;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid transparent;
+  border-radius: 2px;
+  width: 60px;
+  height: 25px;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.4);
+}
+.main1 .comhub1 .comhub2 .box4 .maindown .down .left .boxleft .svg {
+  background-image: url(/imgs/award_icon.svg);
+  width: 13px;
+  height: 21px;
+}
+.main1 .comhub1 .comhub2 .box4 .maindown .down .boxright {
+  display: flex;
+  width: 120px;
+  height: 25px;
+  gap: 5px;
+}
+.main1 .comhub1 .comhub2 .box4 .maindown .down .boxright .rightbox {
+  display: flex;
+  color: rgb(124, 197, 251);
+}
+.main1 .comhub1 .comhub2 .box4 .maindown .down .boxright .rightbox span {
+  font-size: 15px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: rgb(124, 197, 251);
+}
+.main1 .comhub1 .comhub2 .box4 .maindown .down .boxright .rightbox .rightboxpic {
+  background-image: url(/imgs/icon_thumbsup.png);
+  background-repeat: no-repeat;
+  width: 20px;
+  height: 20px;
+  color: rgb(124, 197, 251);
+}
+.main1 .comhub1 .comhub2 .box4 .maindown .down .boxright .awardbox {
+  display: flex;
+  gap: 5px;
+}
+.main1 .comhub1 .comhub2 .box4 .maindown .down .boxright .awardbox span {
+  font-size: 15px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: rgb(124, 197, 251);
+  line-height: 20px;
+}
+.main1 .comhub1 .comhub2 .box4 .maindown .down .boxright .boxcom {
+  display: flex;
+  color: #969696;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.main1 .comhub1 .comhub2 .box4 .maindown .down .boxright .boxcom .boxcompic {
+  background-image: url(/imgs/comment_quoteicon.png);
+  width: 16px;
+  height: 16px;
+}
+.main1 .comhub1 .comhub2 .box4 .maindown .downline {
+  border-top: 1px solid;
+  color: rgb(99, 99, 99);
+  width: 100%;
+  height: 1px;
+}
+.main1 .comhub1 .comhub2 .box5 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 326px;
+  height: 347px;
+  overflow: hidden;
+  background-color: #0d131b;
+  cursor: pointer;
+}
+.main1 .comhub1 .comhub2 .box5 .pic {
+  background-image: url(/imgs/zomboid.gif);
+  background-position: center;
+  background-size: cover;
+  width: 100%;
+  height: 100%;
+}
+.main1 .comhub1 .comhub2 .box5 .maindown {
+  height: 120px;
+}
+.main1 .comhub1 .comhub2 .box5 .maindown .downdown {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30%;
+  height: 40%;
+}
+.main1 .comhub1 .comhub2 .box5 .maindown .downdown span {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #636363;
+  font-size: 13px;
+}
+.main1 .comhub1 .comhub2 .box5 .maindown .down {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  height: 50px;
+  padding: 5px;
+}
+.main1 .comhub1 .comhub2 .box5 .maindown .down .left {
+  display: flex;
+  gap: 5px;
+}
+.main1 .comhub1 .comhub2 .box5 .maindown .down .left .leftbox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid transparent;
+  border-radius: 2px;
+  background: rgba(0, 0, 0, 0.4);
+  width: 25px;
+  height: 25px;
+}
+.main1 .comhub1 .comhub2 .box5 .maindown .down .left .leftbox i {
+  color: white;
+}
+.main1 .comhub1 .comhub2 .box5 .maindown .down .left .boxleft {
+  display: flex;
+  gap: 2px;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid transparent;
+  border-radius: 2px;
+  width: 60px;
+  height: 25px;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.4);
+}
+.main1 .comhub1 .comhub2 .box5 .maindown .down .left .boxleft .svg {
+  background-image: url(/imgs/award_icon.svg);
+  width: 13px;
+  height: 21px;
+}
+.main1 .comhub1 .comhub2 .box5 .maindown .down .boxright {
+  display: flex;
+  width: 120px;
+  height: 25px;
+  gap: 5px;
+}
+.main1 .comhub1 .comhub2 .box5 .maindown .down .boxright .rightbox {
+  display: flex;
+  color: rgb(124, 197, 251);
+}
+.main1 .comhub1 .comhub2 .box5 .maindown .down .boxright .rightbox span {
+  font-size: 15px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: rgb(124, 197, 251);
+}
+.main1 .comhub1 .comhub2 .box5 .maindown .down .boxright .rightbox .rightboxpic {
+  background-image: url(/imgs/icon_thumbsup.png);
+  background-repeat: no-repeat;
+  width: 20px;
+  height: 20px;
+  color: rgb(124, 197, 251);
+}
+.main1 .comhub1 .comhub2 .box5 .maindown .down .boxright .awardbox {
+  display: flex;
+  gap: 5px;
+}
+.main1 .comhub1 .comhub2 .box5 .maindown .down .boxright .awardbox span {
+  font-size: 15px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: rgb(124, 197, 251);
+  line-height: 20px;
+}
+.main1 .comhub1 .comhub2 .box5 .maindown .down .boxright .boxcom {
+  display: flex;
+  color: #969696;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.main1 .comhub1 .comhub2 .box5 .maindown .down .boxright .boxcom .boxcompic {
+  background-image: url(/imgs/comment_quoteicon.png);
+  width: 16px;
+  height: 16px;
+}
+.main1 .comhub1 .comhub2 .box5 .maindown .downline {
+  border-top: 1px solid;
+  color: rgb(99, 99, 99);
+  width: 100%;
+  height: 1px;
+}
+.main1 .comhub1 .comhub2 .boxmid {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+  height: 487px;
+  overflow: hidden;
+  background-color: #0d131b;
+  cursor: pointer;
+}
+.main1 .comhub1 .comhub2 .boxmid .pic {
+  width: 100%;
+  height: 100%;
+  background-image: url(/imgs/1731907447_new_Death\ note.gif);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+.main1 .comhub1 .comhub2 .boxmid .maindown {
+  height: 120px;
+}
+.main1 .comhub1 .comhub2 .boxmid .maindown .downdown {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 10%;
+  height: 40%;
+}
+.main1 .comhub1 .comhub2 .boxmid .maindown .downdown span {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #636363;
+  font-size: 13px;
+}
+.main1 .comhub1 .comhub2 .boxmid .maindown .down {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  height: 50px;
+  padding: 5px;
+}
+.main1 .comhub1 .comhub2 .boxmid .maindown .down .left {
+  display: flex;
+  gap: 5px;
+}
+.main1 .comhub1 .comhub2 .boxmid .maindown .down .left .leftbox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid transparent;
+  border-radius: 2px;
+  background: rgba(0, 0, 0, 0.4);
+  width: 25px;
+  height: 25px;
+}
+.main1 .comhub1 .comhub2 .boxmid .maindown .down .left .leftbox i {
+  color: white;
+}
+.main1 .comhub1 .comhub2 .boxmid .maindown .down .left .boxleft {
+  display: flex;
+  gap: 2px;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid transparent;
+  border-radius: 2px;
+  width: 60px;
+  height: 25px;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.4);
+}
+.main1 .comhub1 .comhub2 .boxmid .maindown .down .left .boxleft .svg {
+  background-image: url(/imgs/award_icon.svg);
+  width: 13px;
+  height: 21px;
+}
+.main1 .comhub1 .comhub2 .boxmid .maindown .down .boxright {
+  display: flex;
+  width: 120px;
+  height: 25px;
+  gap: 5px;
+}
+.main1 .comhub1 .comhub2 .boxmid .maindown .down .boxright .rightbox {
+  display: flex;
+  color: rgb(124, 197, 251);
+}
+.main1 .comhub1 .comhub2 .boxmid .maindown .down .boxright .rightbox span {
+  font-size: 15px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: rgb(124, 197, 251);
+}
+.main1 .comhub1 .comhub2 .boxmid .maindown .down .boxright .rightbox .rightboxpic {
+  background-image: url(/imgs/icon_thumbsup.png);
+  background-repeat: no-repeat;
+  width: 20px;
+  height: 20px;
+  color: rgb(124, 197, 251);
+}
+.main1 .comhub1 .comhub2 .boxmid .maindown .down .boxright .awardbox {
+  display: flex;
+  gap: 5px;
+}
+.main1 .comhub1 .comhub2 .boxmid .maindown .down .boxright .awardbox span {
+  font-size: 15px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: rgb(124, 197, 251);
+  line-height: 20px;
+}
+.main1 .comhub1 .comhub2 .boxmid .maindown .down .boxright .boxcom {
+  display: flex;
+  color: #969696;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.main1 .comhub1 .comhub2 .boxmid .maindown .down .boxright .boxcom .boxcompic {
+  background-image: url(/imgs/comment_quoteicon.png);
+  width: 16px;
+  height: 16px;
+}
+.main1 .comhub1 .comhub2 .boxmid .maindown .downline {
+  border-top: 1px solid;
+  color: rgb(99, 99, 99);
+  width: 100%;
+  height: 1px;
+}
+.main1 .comhub1 .comhub2 .box6 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 657px;
+  height: 687px;
+  overflow: hidden;
+  background-color: #0d131b;
+  position: relative;
+  cursor: pointer;
+}
+.main1 .comhub1 .comhub2 .box6 .background {
+  display: flex;
+  align-items: end;
+  position: absolute;
+  width: 50%;
+  height: 20%;
+  background-image: url(/imgs/bg_workshopitem\ absolute.png);
+  background-position: center;
+  background-size: cover;
+  bottom: 77px;
+  right: -1px;
+  z-index: 0;
+}
+.main1 .comhub1 .comhub2 .box6 .pic {
+  content: url(https://images.steamusercontent.com/ugc/11235904240476394224/AAFC5C4F7245E11AE04A498C77827A16FE29A8A1/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false);
+  background-position: center;
+  background-size: cover;
+  width: 99%;
+  height: 95%;
+  z-index: 1;
+}
+.main1 .comhub1 .comhub2 .box6 .maindown {
+  height: 220px;
+  width: 617px;
+}
+.main1 .comhub1 .comhub2 .box6 .maindown .downdown {
+  display: flex;
+  padding: 10px;
+  width: 10%;
+  height: 400px;
+}
+.main1 .comhub1 .comhub2 .box6 .maindown .downdown span {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #636363;
+  font-size: 13px;
+}
+.main1 .comhub1 .comhub2 .box6 .maindown .down {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  height: 50px;
+  padding: 5px;
+}
+.main1 .comhub1 .comhub2 .box6 .maindown .down .left {
+  display: flex;
+  gap: 5px;
+}
+.main1 .comhub1 .comhub2 .box6 .maindown .down .left .leftbox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid transparent;
+  border-radius: 2px;
+  background: rgba(0, 0, 0, 0.4);
+  width: 25px;
+  height: 25px;
+}
+.main1 .comhub1 .comhub2 .box6 .maindown .down .left .leftbox i {
+  color: white;
+}
+.main1 .comhub1 .comhub2 .box6 .maindown .down .left .boxleft {
+  display: flex;
+  gap: 2px;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid transparent;
+  border-radius: 2px;
+  width: 60px;
+  height: 25px;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.4);
+}
+.main1 .comhub1 .comhub2 .box6 .maindown .down .left .boxleft .svg {
+  background-image: url(/imgs/award_icon.svg);
+  width: 13px;
+  height: 21px;
+}
+.main1 .comhub1 .comhub2 .box6 .maindown .down .boxright {
+  display: flex;
+  width: 120px;
+  height: 25px;
+  gap: 5px;
+}
+.main1 .comhub1 .comhub2 .box6 .maindown .down .boxright .rightbox {
+  display: flex;
+  color: rgb(124, 197, 251);
+}
+.main1 .comhub1 .comhub2 .box6 .maindown .down .boxright .rightbox span {
+  font-size: 15px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: rgb(124, 197, 251);
+}
+.main1 .comhub1 .comhub2 .box6 .maindown .down .boxright .rightbox .rightboxpic {
+  background-image: url(/imgs/icon_thumbsup.png);
+  background-repeat: no-repeat;
+  width: 20px;
+  height: 20px;
+  color: rgb(124, 197, 251);
+}
+.main1 .comhub1 .comhub2 .box6 .maindown .down .boxright .awardbox {
+  display: flex;
+  gap: 5px;
+}
+.main1 .comhub1 .comhub2 .box6 .maindown .down .boxright .awardbox span {
+  font-size: 15px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: rgb(124, 197, 251);
+  line-height: 20px;
+}
+.main1 .comhub1 .comhub2 .box6 .maindown .down .boxright .boxcom {
+  display: flex;
+  color: #969696;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.main1 .comhub1 .comhub2 .box6 .maindown .down .boxright .boxcom .boxcompic {
+  background-image: url(/imgs/comment_quoteicon.png);
+  width: 16px;
+  height: 16px;
+}
+.main1 .comhub1 .comhub2 .box6 .maindown .downline {
+  border-top: 1px solid;
+  color: rgb(99, 99, 99);
+  width: 100%;
+  height: 1px;
+}
+.main1 .comhub1 .comhub2 .box7 {
+  display: flex;
+  flex-direction: column;
+  gap: 120px;
+  width: 317px;
+  height: 687px;
+}
+.main1 .comhub1 .comhub2 .box7 .up {
+  width: 317px;
+  height: 252px;
+  background-color: #0d131b;
+  position: relative;
+  z-index: 11;
+  cursor: pointer;
+}
+.main1 .comhub1 .comhub2 .box7 .up .background {
+  display: flex;
+  align-items: end;
+  position: absolute;
+  width: 100%;
+  height: 50%;
+  background-image: url(/imgs/bg_workshopitem\ absolute.png);
+  background-position: bottom right;
+  background-size: cover;
+  background-repeat: no-repeat;
+  bottom: -55px;
+  right: 1px;
+  z-index: 1;
+}
+.main1 .comhub1 .comhub2 .box7 .up .uppic {
+  position: relative;
+  z-index: 111;
+  background-image: url(/imgs/download\ gambl.jpg);
+  width: 98%;
+  height: 98%;
+  background-position: center;
+  background-size: cover;
+}
+.main1 .comhub1 .comhub2 .box7 .up .updowndescrib {
+  width: 317px;
+  height: 120px;
+  background-color: #0d131b;
+}
+.main1 .comhub1 .comhub2 .box7 .up .updowndescrib .frstdes {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 50%;
+  width: 100%;
+}
+.main1 .comhub1 .comhub2 .box7 .up .updowndescrib .frstdes span {
+  height: 10px;
+  width: 290px;
+  color: #636363;
+  font-family: Arial, Sans-Serif;
+  font-size: 13px;
+  z-index: 1;
+}
+.main1 .comhub1 .comhub2 .box7 .up .updowndescrib .desline {
+  border-top: 1px solid;
+  color: rgb(99, 99, 99);
+  width: 100%;
+  height: 1px;
+}
+.main1 .comhub1 .comhub2 .box7 .up .updowndescrib .scnddes {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 50%;
+  width: 100%;
+}
+.main1 .comhub1 .comhub2 .box7 .up .updowndescrib .scnddes span {
+  height: 40px;
+  width: 290px;
+  color: #636363;
+  font-family: Arial, Sans-Serif;
+  font-size: 13px;
+}
+.main1 .comhub1 .comhub2 .box7 .down {
+  width: 317px;
+  height: 252px;
+  background-color: #0d131b;
+  position: relative;
+  z-index: 11;
+  cursor: pointer;
+}
+.main1 .comhub1 .comhub2 .box7 .down .downpic {
+  position: relative;
+  z-index: 111;
+  background-image: url(/imgs/download\ witcher.jpg);
+  width: 98%;
+  height: 95%;
+  background-position: center;
+  background-size: cover;
+}
+.main1 .comhub1 .comhub2 .box7 .down .background {
+  display: flex;
+  align-items: end;
+  position: absolute;
+  width: 100%;
+  height: 50%;
+  background-image: url(/imgs/bg_workshopitem\ absolute.png);
+  background-position: bottom right;
+  background-size: cover;
+  background-repeat: no-repeat;
+  bottom: -30px;
+  right: 1px;
+  z-index: 1;
+}
+.main1 .comhub1 .comhub2 .box7 .down .downdescrib {
+  width: 317px;
+  height: 85px;
+  background-color: #0d131b;
+}
+.main1 .comhub1 .comhub2 .box7 .down .downdescrib .thrddes {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 50%;
+  width: 100%;
+}
+.main1 .comhub1 .comhub2 .box7 .down .downdescrib .thrddes span {
+  height: 30px;
+  width: 290px;
+  color: #636363;
+  font-family: Arial, Sans-Serif;
+  font-size: 13px;
+}
+.main1 .comhub1 .comhub2 .box7 .down .downdescrib .desline {
+  border-top: 1px solid;
+  color: rgb(99, 99, 99);
+  width: 100%;
+  height: 1px;
+}
+.main1 .comhub1 .comhub2 .box7 .down .downdescrib .frthdes {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 50%;
+  width: 100%;
+}
+.main1 .comhub1 .comhub2 .box7 .down .downdescrib .frthdes span {
+  height: 30px;
+  width: 290px;
+  color: #636363;
+  font-family: Arial, Sans-Serif;
+  font-size: 13px;
+}
+
+@media screen and (max-width: 1000px) {
+  .box1 {
+    width: 49% !important;
+  }
+  .box2 {
+    width: 49% !important;
+  }
+  .box3 {
+    width: 49% !important;
+  }
+  .box4 {
+    width: 49% !important;
+  }
+  .box5 {
+    width: 49% !important;
+  }
+  .boxmid {
+    width: 49% !important;
+    height: 347px !important;
+  }
+  .box6 {
+    width: 62% !important;
+  }
+  .box7 {
+    width: 35% !important;
+  }
+  .comprnt {
+    width: 100% !important;
+    height: 400px !important;
+    height: 200px !important;
+  }
+  .home {
+    display: none !important;
+    max-width: 100% !important;
+    height: 10px !important;
+  }
+  .commbox {
+    display: flex !important;
+    justify-content: center !important;
+    width: 100% !important;
+    height: 40px !important;
+  }
+  .commbox .searchbox {
+    display: flex !important;
+    justify-content: center !important;
+    width: 99% !important;
+    height: 100px !important;
+    background-color: #0d131b !important;
+  }
+  .commbox .searchbox .boxcont {
+    width: 95% !important;
+    display: flex !important;
+    justify-content: space-between !important;
+    height: 50px !important;
+  }
+  .commbox .searchbox .boxcont .contline {
+    display: none !important;
+  }
+  .commbox .searchbox .boxcont .up {
+    width: 450px;
+  }
+  .commbox .searchbox .boxcont .down {
+    width: 450px;
+  }
+  .commbox .searchbox .boxcont input {
+    width: 100% !important;
+  }
+  .commain {
+    display: flex !important;
+    justify-content: center !important;
+    width: 100% !important;
+  }
+  .responsivenav {
+    display: none !important;
+  }
+  .respcont {
+    display: none !important;
+  }
+  .communitytabs {
+    display: none !important;
+  }
+  .tabline {
+    display: none !important;
+  }
+  .btns1 {
+    width: 99% !important;
+  }
+  .main1 {
+    gap: 20px !important;
+  }
+  .respcom1 {
+    display: flex !important;
+    justify-content: center !important;
+    width: 99%;
+  }
+  .respcom1 .border {
+    width: 100%;
+    background-color: #417B9C;
+    height: 45px;
+  }
+  .respcom1 .border select {
+    background: #0d121a;
+    color: white;
+    border: 1px solid #66C0F4;
+    -o-border-image: linear-gradient(#66C0F4, #417B9c);
+       border-image: linear-gradient(#66C0F4, #417B9c);
+    border-image-slice: 1;
+    width: 100%;
+    height: 40px;
+  }
+}
+@media screen and (max-width: 1000px) and (max-width: 620px) {
+  .comhub2 {
+    width: 100% !important;
+  }
+  .box1 {
+    width: 100% !important;
+  }
+  .box2 {
+    width: 100% !important;
+  }
+  .box3 {
+    width: 100% !important;
+  }
+  .box4 {
+    width: 100% !important;
+  }
+  .box5 {
+    width: 100% !important;
+  }
+  .boxmid {
+    width: 100% !important;
+    height: 347px !important;
+  }
+  .box6 {
+    width: 100% !important;
+  }
+  .box7 {
+    display: none !important;
+  }
+}
+@media screen and (max-width: 440px) {
+  .main1 {
+    gap: 40px !important;
+  }
+}/*# sourceMappingURL=comm.css.map */

@@ -1,0 +1,1537 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none !important;
+}
+
+header {
+  position: relative;
+  z-index: 1111111;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  height: 104px;
+  background-color: #171d25;
+  overflow: hidden;
+}
+header .content {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  width: 950px;
+  height: 104px;
+}
+header .content nav {
+  display: flex;
+  width: 200px;
+  gap: 15px;
+  margin-top: 8px;
+  z-index: 10000;
+}
+header .content .logo {
+  display: flex;
+  background-image: url(https://store.fastly.steamstatic.com/public/shared/images/header/logo_steam.svg?t=962016);
+  background-size: cover;
+  background-position: center;
+  font-size: 14px;
+  width: 176px;
+  height: 44px;
+}
+header .content .global {
+  justify-content: end;
+  color: #dcdedf;
+  font-size: 12px;
+  width: 500px;
+  height: 90px;
+  display: flex;
+  vertical-align: top;
+  gap: 10px;
+  line-height: 25px;
+}
+header .content .global .instal {
+  line-height: 25px;
+  height: 25px;
+  background-image: url(https://store.fastly.steamstatic.com/public/shared/images/header/btn_header_installsteam_download.png?v=1);
+  padding-left: 35px;
+  padding-right: 9px;
+  background-position: 10px 5px;
+  background-repeat: no-repeat;
+  background-color: #5c7e10;
+}
+header a {
+  color: #dcdedf;
+  font-family: "Motiva Sans", "Twemoji", "Noto Sans", Helvetica, sans-serif;
+}
+
+.respcont {
+  display: none;
+  width: 100%;
+  height: 20vh;
+}
+.respcont .responsivenav {
+  display: flex;
+  max-height: 50%;
+  width: 100%;
+  background-color: red;
+}
+
+a:hover {
+  color: white;
+  cursor: pointer;
+}
+
+@media screen and (max-width: 1000px) {
+  header {
+    height: 62px;
+  }
+  nav {
+    display: none !important;
+  }
+  .global {
+    display: none !important;
+  }
+  .content {
+    height: 100% !important;
+    display: flex !important;
+    justify-content: center;
+  }
+  .content .logo {
+    width: 140px !important;
+    height: 35px !important;
+  }
+  .respcont {
+    display: flex;
+    width: 100%;
+    height: 251px;
+  }
+  .respcont .responsivenav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    max-height: 100%;
+    width: 100%;
+    background: rgba(103, 193, 245, 0.4);
+    background-image: linear-gradient(90deg, rgba(62, 103, 150, 0.918) 11.38%, rgba(58, 120, 177, 0.8) 25.23%, rgb(15, 33, 110) 100%);
+  }
+  .respcont .responsivenav .tabcont {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 96%;
+    height: 95%;
+    gap: 5px;
+  }
+  .respcont .responsivenav .tabcont span {
+    color: rgb(229, 229, 229);
+    text-shadow: 0px 2px 3px rgba(0, 0, 0, 0.3);
+    font-weight: 600;
+    font-size: 14px;
+  }
+  .respcont .responsivenav .tabcont .tab {
+    height: 30px;
+  }
+  .respcont .responsivenav .searchcont {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid rgba(0, 0, 0, 0.3);
+    height: 27px;
+    width: 100%;
+    box-shadow: 1px 1px 0px rgba(255, 255, 255, 0.2);
+    color: #fff;
+    padding: 0px 6px;
+    outline: none;
+    border-radius: 3px;
+    background-color: #316282;
+  }
+  .respcont .responsivenav .searchcont button {
+    position: absolute;
+    right: -0.5px;
+    border-radius: 3px;
+    border: 0px;
+    background-image: url(/imgs/search_icon_btn.png);
+  }
+  .respcont .responsivenav .searchcont input {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+  }
+  .respcont .responsivenav .searchcont ::-moz-placeholder {
+    color: #0e1c25;
+    text-shadow: 1px 1px 0px rgba(255, 255, 255, 0.1);
+    font-style: italic;
+    font-size: 14px;
+  }
+  .respcont .responsivenav .searchcont ::placeholder {
+    color: #0e1c25;
+    text-shadow: 1px 1px 0px rgba(255, 255, 255, 0.1);
+    font-style: italic;
+    font-size: 14px;
+  }
+}
+.aboutmain {
+  display: flex;
+  overflow: hidden;
+  justify-content: center;
+  width: 100%;
+  height: 700px;
+  font-family: "Motiva Sans", Sans-serif;
+  font-weight: 500;
+  background: #1D2024;
+  color: #fff;
+}
+.aboutmain .mainbox {
+  display: flex;
+  justify-content: center;
+  width: 1130px;
+}
+.aboutmain .mainbox .title {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 15px;
+  width: 50%;
+  height: 75%;
+}
+.aboutmain .mainbox .title .up {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.aboutmain .mainbox .title .up .background1 {
+  position: absolute;
+  left: 0;
+  right: 40%;
+  top: -40%;
+  height: 400px;
+  background-image: radial-gradient(circle closest-side, rgba(0, 111, 255, 0.13), transparent);
+  background-size: 100%;
+  background-repeat: no-repeat;
+  background-position: center center;
+  z-index: 1000;
+}
+.aboutmain .mainbox .title .up .img {
+  background-image: url(/imgs/logo_steam.svg);
+  background-position: center;
+  background-size: 99%;
+  background-repeat: no-repeat;
+  width: 240px;
+  height: 95px;
+  z-index: 1000;
+}
+.aboutmain .mainbox .title .up .subtitle {
+  width: 485px;
+  font-size: 24px;
+  font-weight: 200;
+  color: #fff;
+}
+.aboutmain .mainbox .title .up .onlinestats {
+  display: flex;
+  width: 315px;
+  justify-content: space-between;
+}
+.aboutmain .mainbox .title .up .onlinestats .uleft {
+  width: 120px;
+}
+.aboutmain .mainbox .title .up .onlinestats .uleft .lup {
+  font-size: 11px;
+  letter-spacing: 1px;
+  color: #AEAEAE;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+.aboutmain .mainbox .title .up .onlinestats .uright {
+  width: 120px;
+}
+.aboutmain .mainbox .title .up .onlinestats .uright .rup {
+  font-size: 11px;
+  letter-spacing: 1px;
+  color: #AEAEAE;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+.aboutmain .mainbox .title .up .uleft .ldown {
+  font-size: 24px;
+  color: #fff;
+}
+.aboutmain .mainbox .title .up .uright .rdown {
+  font-size: 24px;
+  color: #fff;
+}
+.aboutmain .mainbox .title .down {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.aboutmain .mainbox .title .down .dup {
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+  width: 260px;
+  height: 48px;
+  padding-right: 25px;
+  text-align: center;
+  text-transform: uppercase;
+  padding: 15px 50px 15px 25px;
+  border-radius: 3px;
+  filter: drop-shadow(0px 3px 6px rgba(0, 0, 0, 0.16));
+  font-size: 18px;
+  line-height: 1;
+  letter-spacing: 0.03em;
+  text-align: left;
+  z-index: 1111;
+  position: relative;
+  font-family: "Motiva Sans", Sans-serif;
+  font-weight: normal;
+  background: linear-gradient(to right, #06bfff 50%, #2b74ff 100%);
+  background-size: 200%;
+  background-position: right 0;
+  transition: background-position 300ms ease-in;
+  background-size: 200%;
+  background-position: right 0;
+  transition: background-position 300ms ease-in;
+}
+.aboutmain .mainbox .title .down .dup:hover {
+  transition: background-position 300ms ease-in;
+  background: linear-gradient(to right, #06bfff 50%, #2b74ff 100%);
+  background-size: 200%;
+}
+.aboutmain .mainbox .title .down .dup a {
+  text-transform: uppercase;
+  font-size: 18px;
+  line-height: 1;
+  letter-spacing: 0.03em;
+  text-align: left;
+  color: #fff;
+}
+.aboutmain .mainbox .title .down .dup .img {
+  background-image: url(/imgs/icon-windows.svg);
+  width: 18px;
+  height: 18px;
+}
+.aboutmain .mainbox .title .down .ddown {
+  display: flex;
+  justify-content: space-between;
+  width: 53%;
+}
+.aboutmain .mainbox .title .down .ddown .dleft span {
+  color: #fff;
+  font-size: 12px;
+  line-height: 20px;
+}
+.aboutmain .mainbox .title .down .ddown .dright {
+  display: flex;
+  gap: 10px;
+}
+.aboutmain .mainbox .title .down .ddown .dright .pic1 {
+  background-image: url(/imgs/icon-macos.svg);
+  width: 16px;
+  height: 16px;
+}
+.aboutmain .mainbox .title .down .ddown .dright .pic2 {
+  background-image: url(/imgs/icon-steamos.svg);
+  width: 16px;
+  height: 16px;
+}
+.aboutmain .mainbox .title .down .ddown .dright .pic3 {
+  background-image: url(/imgs/icon-chromeos.svg);
+  width: 16px;
+  height: 16px;
+}
+.aboutmain .mainbox .vd {
+  position: relative;
+  width: 750px;
+}
+.aboutmain .mainbox .vd .video {
+  position: absolute;
+  bottom: 100px;
+  width: 750px;
+  height: 100%;
+}
+.aboutmain .mainbox .vd .background {
+  position: absolute;
+  background-image: radial-gradient(ellipse farthest-side, rgba(0, 111, 255, 0.15), transparent);
+  width: 880px;
+  height: 100%;
+  z-index: 11;
+  bottom: 10%;
+  right: -25%;
+  z-index: 1;
+}
+
+.aboutmain2 {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 800px;
+  background: #1D2024;
+  font-family: "Motiva Sans", Sans-serif;
+}
+.aboutmain2 .btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  height: 43px;
+}
+.aboutmain2 .btn a {
+  color: #6B6B6B;
+  font-size: 13px;
+  font-weight: 600;
+  z-index: 1;
+  letter-spacing: 1px;
+}
+.aboutmain2 .btn .arrow {
+  border: 1px solid #707070;
+  width: 11px;
+  height: 11px;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+.aboutmain2 .main2 {
+  display: flex;
+  justify-content: space-between;
+  gap: 100px;
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+.aboutmain2 .main2 .abspic {
+  z-index: 0;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-image: radial-gradient(ellipse farthest-side, rgba(0, 111, 255, 0.15), transparent);
+  background-position: center center;
+  background-size: 100%;
+  top: -15%;
+  bottom: -20%;
+  left: 0;
+  right: 0;
+}
+.aboutmain2 .main2 .leftgames {
+  width: 30%;
+  position: relative;
+}
+.aboutmain2 .main2 .leftgames .pic1 {
+  position: absolute;
+  background-image: url(/imgs/abs1.jpg);
+  background-position: center;
+  background-size: cover;
+  width: 130px;
+  height: 48px;
+  right: -40px;
+  top: 100px;
+  bottom: auto;
+  box-shadow: 0px 3px 10px 0px rgba(0, 0, 0, 0.75);
+  transform: translate3d(auto, auto, auto);
+}
+.aboutmain2 .main2 .leftgames .pic2 {
+  position: absolute;
+  background-image: url(/imgs/abs2.jpg);
+  background-position: center;
+  background-size: cover;
+  width: 180px;
+  height: 67px;
+  right: 180px;
+  top: 120px;
+  bottom: auto;
+  box-shadow: 0px 3px 10px 0px rgba(0, 0, 0, 0.75);
+}
+.aboutmain2 .main2 .leftgames .pic3 {
+  position: absolute;
+  background-image: url(/imgs/abs3.jpg);
+  background-position: center;
+  background-size: cover;
+  width: 110px;
+  height: 41px;
+  right: 300px;
+  top: 200px;
+  bottom: auto;
+  box-shadow: 0px 3px 10px 0px rgba(0, 0, 0, 0.75);
+}
+.aboutmain2 .main2 .leftgames .pic4 {
+  position: absolute;
+  background-image: url(/imgs/abs4.jpg);
+  background-position: center;
+  background-size: cover;
+  width: 220px;
+  height: 82px;
+  right: 40px;
+  top: 280px;
+  bottom: auto;
+  box-shadow: 0px 3px 10px 0px rgba(0, 0, 0, 0.75);
+}
+.aboutmain2 .main2 .leftgames .pic5 {
+  position: absolute;
+  background-image: url(/imgs/abs5.jpg);
+  background-position: center;
+  background-size: cover;
+  width: 110px;
+  height: 41px;
+  right: 300px;
+  top: 420px;
+  bottom: auto;
+  box-shadow: 0px 3px 10px 0px rgba(0, 0, 0, 0.75);
+}
+.aboutmain2 .main2 .leftgames .pic6 {
+  position: absolute;
+  background-image: url(/imgs/abs6.jpg);
+  background-position: center;
+  background-size: cover;
+  width: 220px;
+  height: 82px;
+  right: 10px;
+  top: 470px;
+  bottom: auto;
+  box-shadow: 0px 3px 10px 0px rgba(0, 0, 0, 0.75);
+}
+.aboutmain2 .main2 .leftgames .pic7 {
+  position: absolute;
+  background-image: url(/imgs/abs7.jpg);
+  background-position: center;
+  background-size: cover;
+  width: 180px;
+  height: 67px;
+  right: 250px;
+  top: 530px;
+  bottom: auto;
+  left: auto;
+  box-shadow: 0px 3px 10px 0px rgba(0, 0, 0, 0.75);
+}
+.aboutmain2 .main2 .leftgames .pic8 {
+  position: absolute;
+  right: -10px;
+  top: 610px;
+  bottom: auto;
+  left: unset;
+  background-image: url(/imgs/abs8.jpg);
+  background-position: center;
+  background-size: cover;
+  width: 110px;
+  height: 41px;
+  box-shadow: 0px 3px 10px 0px rgba(0, 0, 0, 0.75);
+}
+.aboutmain2 .main2 .midtitle {
+  display: flex;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  width: 673px;
+  height: 623px;
+  z-index: 100;
+}
+.aboutmain2 .main2 .midtitle h2 {
+  font-size: 45px;
+  font-weight: 700;
+  color: #fff;
+}
+.aboutmain2 .main2 .midtitle span {
+  text-align: center;
+  font-size: 20px;
+  width: 450px;
+  color: #fff;
+}
+.aboutmain2 .main2 .midtitle .arrow2 {
+  display: flex;
+  gap: 10px;
+}
+.aboutmain2 .main2 .midtitle .arrow2 a {
+  font-size: 20px;
+  color: #2EBFFF;
+  font-weight: 500;
+}
+.aboutmain2 .main2 .midtitle .arrow2 .arrowbox {
+  font-size: 20px;
+  font-weight: 500;
+  color: #2EBFFF;
+  line-height: 21px;
+  cursor: pointer;
+}
+.aboutmain2 .main2 .rightgames {
+  position: relative;
+  width: 30%;
+}
+.aboutmain2 .main2 .rightgames .pic1 {
+  position: absolute;
+  background-image: url(/imgs/abs9.jpg);
+  background-position: center;
+  background-size: cover;
+  width: 130px;
+  height: 48px;
+  left: -40px;
+  top: 100px;
+  bottom: auto;
+  box-shadow: 0px 3px 10px 0px rgba(0, 0, 0, 0.75);
+}
+.aboutmain2 .main2 .rightgames .pic2 {
+  position: absolute;
+  background-image: url(/imgs/abs10.jpg);
+  background-position: center;
+  background-size: cover;
+  width: 180px;
+  height: 67px;
+  box-shadow: 0px 3px 10px 0px rgba(0, 0, 0, 0.75);
+  left: 180px;
+  top: 120px;
+  bottom: auto;
+}
+.aboutmain2 .main2 .rightgames .pic3 {
+  position: absolute;
+  background-image: url(/imgs/abs11.jpg);
+  background-position: center;
+  background-size: cover;
+  width: 110px;
+  height: 41px;
+  left: 300px;
+  top: 250px;
+  bottom: auto;
+  box-shadow: 0px 3px 10px 0px rgba(0, 0, 0, 0.75);
+}
+.aboutmain2 .main2 .rightgames .pic4 {
+  position: absolute;
+  background-image: url(/imgs/rustcover.webp);
+  background-position: center;
+  background-size: cover;
+  width: 220px;
+  height: 92px;
+  left: 40px;
+  top: 280px;
+  bottom: auto;
+  box-shadow: 0px 3px 10px 0px rgba(0, 0, 0, 0.75);
+}
+.aboutmain2 .main2 .rightgames .pic5 {
+  position: absolute;
+  background-image: url(/imgs/abs12.jpg);
+  background-position: center;
+  background-size: cover;
+  width: 110px;
+  height: 41px;
+  left: 290px;
+  top: 450px;
+  bottom: auto;
+  box-shadow: 0px 3px 10px 0px rgba(0, 0, 0, 0.75);
+}
+.aboutmain2 .main2 .rightgames .pic6 {
+  position: absolute;
+  background-image: url(/imgs/abs13.jpg);
+  background-position: center;
+  background-size: cover;
+  width: 220px;
+  height: 82px;
+  left: 0;
+  top: 500px;
+  bottom: auto;
+  box-shadow: 0px 3px 10px 0px rgba(0, 0, 0, 0.75);
+}
+.aboutmain2 .main2 .rightgames .pic7 {
+  position: absolute;
+  background-image: url(/imgs/abs14.jpg);
+  background-position: center;
+  background-size: cover;
+  width: 180px;
+  height: 67px;
+  left: 250px;
+  top: 580px;
+  bottom: auto;
+  box-shadow: 0px 3px 10px 0px rgba(0, 0, 0, 0.75);
+}
+
+.leftgames .pic1 {
+  animation: fade1 forwards;
+  animation-timeline: view();
+}
+.leftgames .pic2 {
+  animation: fade2 forwards;
+  animation-timeline: view();
+}
+.leftgames .pic4 {
+  animation: fade4 forwards;
+  animation-timeline: view();
+}
+.leftgames .pic6 {
+  animation: fade6 forwards;
+  animation-timeline: view();
+}
+
+.rightgames .pic1 {
+  animation: fade1 forwards;
+  animation-timeline: view();
+}
+.rightgames .pic2 {
+  animation: fade2 forwards;
+  animation-timeline: view();
+}
+.rightgames .pic4 {
+  animation: fade4 forwards;
+  animation-timeline: view();
+}
+.rightgames .pic6 {
+  animation: fade6 forwards;
+  animation-timeline: view();
+}
+
+@keyframes fade1 {
+  from {
+    bottom: 5%;
+    opacity: 1;
+  }
+  to {
+    top: 1%;
+    opacity: 0.7;
+  }
+}
+@keyframes fade2 {
+  from {
+    bottom: 7%;
+    opacity: 1;
+  }
+  to {
+    top: 1%;
+    opacity: 0.7;
+  }
+}
+@keyframes fade4 {
+  from {
+    bottom: 30%;
+    opacity: 1;
+  }
+  to {
+    top: 15%;
+    opacity: 0.7;
+  }
+}
+@keyframes fade6 {
+  from {
+    bottom: 80%;
+    opacity: 1;
+  }
+  to {
+    top: 40%;
+    opacity: 0.7;
+  }
+}
+@keyframes fade7 {
+  from {
+    bottom: 800px;
+    opacity: 1;
+  }
+  to {
+    top: 800px;
+    opacity: 0.7;
+  }
+}
+@media screen and (max-width: 1800px) {
+  .main2 {
+    overflow: hidden !important;
+  }
+}
+@media screen and (max-width: 1070px) {
+  .mainbox {
+    width: 80% !important;
+  }
+  .up {
+    width: 50% !important;
+  }
+  .up .subtitle {
+    font-size: 18px !important;
+    z-index: 10000 !important;
+    width: 350px !important;
+  }
+  .vd {
+    width: 135% !important;
+  }
+  .vd .video {
+    width: 135% !important;
+  }
+  footer {
+    display: none;
+  }
+  .gridboxprnt {
+    max-width: 100% !important;
+    align-items: center !important;
+  }
+  .gridboxprnt .gridboxes {
+    width: 110% !important;
+    grid-template-columns: repeat(auto-fit, 300px) !important;
+  }
+  .lines .title .up h2 {
+    font-size: 5vw !important;
+  }
+  .lines .title .mid span {
+    font-size: 2vw !important;
+  }
+  .lines .title .down a {
+    font-size: 2vw !important;
+  }
+  .lines .abspic {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    width: 50% !important;
+  }
+  .lines .abspic .pic1 {
+    width: 100% !important;
+  }
+  .lines .abspic .pic2 {
+    width: 90% !important;
+  }
+  .lines .abspic .pic3 {
+    width: 90% !important;
+  }
+  .lines .abspic .pic4 {
+    width: 100% !important;
+  }
+}
+@media screen and (max-width: 770px) {
+  .aboutmain {
+    height: 1100px;
+  }
+  .mainbox {
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    order: 2 !important;
+    width: 100% !important;
+    height: 70% !important;
+  }
+  .title {
+    order: 1 !important;
+    width: 90% !important;
+  }
+  .title .up {
+    width: 100% !important;
+  }
+  .title .up .subtitle {
+    width: 100% !important;
+    font-size: 5vw !important;
+  }
+  .title .up .img {
+    width: 70% !important;
+    height: 120px !important;
+  }
+  .title .up .onlinestats {
+    width: 100% !important;
+  }
+  .title .up .onlinestats .uleft {
+    width: 50% !important;
+  }
+  .title .up .onlinestats .uleft .lup {
+    width: 50% !important;
+  }
+  .title .up .onlinestats .uleft .lup span {
+    width: 100% !important;
+    font-size: 3vw !important;
+  }
+  .title .up .onlinestats .uleft .ldown {
+    width: 50% !important;
+  }
+  .title .up .onlinestats .uleft .ldown span {
+    width: 100% !important;
+    font-size: 5vw;
+  }
+  .title .up .onlinestats .uright {
+    width: 50% !important;
+  }
+  .title .up .onlinestats .uright .rup {
+    width: 100% !important;
+  }
+  .title .up .onlinestats .uright .rup span {
+    width: 100% !important;
+    font-size: 3vw !important;
+  }
+  .title .up .onlinestats .uright .rdown {
+    width: 100% !important;
+  }
+  .title .up .onlinestats .uright .rdown span {
+    width: 100% !important;
+    font-size: 5vw !important;
+  }
+  .title .down .dup {
+    display: flex !important;
+    align-items: center !important;
+    width: 100% !important;
+  }
+  .title .down .dup a {
+    font-size: 3vw !important;
+  }
+  .title .down .ddown .dleft span {
+    font-size: 3vw !important;
+  }
+  .background1 {
+    display: none !important;
+  }
+  .vd {
+    margin-right: 40% !important;
+    width: 100% !important;
+  }
+  .vd .video {
+    position: static !important;
+    width: 120% !important;
+  }
+}
+@media screen and (max-width: 1340px) {
+  .midtitle h2 {
+    font-size: 30px !important;
+  }
+  .midtitle span {
+    font-size: 15px !important;
+    width: 300px !important;
+  }
+  .midtitle a {
+    font-size: 15px !important;
+  }
+}
+@media screen and (max-width: 795px) {
+  .lines {
+    flex-direction: column !important;
+    height: 100% !important;
+  }
+  .lines .title {
+    width: 90% !important;
+    height: auto !important;
+  }
+  .lines .title .up {
+    width: 100%;
+  }
+  .lines .title .up h2 {
+    font-size: 8.4vw !important;
+  }
+  .lines .title .mid {
+    width: 100% !important;
+  }
+  .lines .title .mid span {
+    font-size: 5vw !important;
+    text-align: center !important;
+  }
+  .lines .title .down {
+    width: 100% !important;
+  }
+  .lines .title .down a {
+    font-size: 5vw !important;
+  }
+  .lines .abspic {
+    width: 100% !important;
+    height: 500px !important;
+  }
+  .lines .abspic .pic1 {
+    width: 100% !important;
+    height: 100% !important;
+    background-size: 75% !important;
+  }
+  .lines .abspic .pic2 {
+    position: static !important;
+    width: 100% !important;
+    height: 100% !important;
+    background-image: url(/imgs/cta_hero_hardware.png) !important;
+    background-size: 75% !important;
+  }
+  .lines .abspic .pic3 {
+    display: none !important;
+    position: static !important;
+    width: 100% !important;
+    background-image: none !important;
+  }
+  .lines .abspic .pic4 {
+    width: 100% !important;
+    height: 100% !important;
+    background-size: 75% !important;
+  }
+  .aboutmain3:nth-child(2) {
+    display: flex !important;
+    order: 1 !important;
+  }
+  .aboutmain2 {
+    height: 1000px !important;
+  }
+  .aboutmain2 .main2 {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: center !important;
+  }
+  .aboutmain2 .main2 .leftgames {
+    display: none !important;
+  }
+  .aboutmain2 .main2 .rightgames {
+    position: static !important;
+    width: 100% !important;
+  }
+  .aboutmain2 .main2 .rightgames .pic1 {
+    display: none !important;
+  }
+  .aboutmain2 .main2 .rightgames .pic2 {
+    display: none !important;
+  }
+  .aboutmain2 .main2 .rightgames .pic3 {
+    display: none !important;
+  }
+  .aboutmain2 .main2 .rightgames .pic4 {
+    display: none !important;
+  }
+  .aboutmain2 .main2 .rightgames .pic5 {
+    display: none !important;
+  }
+  .aboutmain2 .main2 .rightgames .pic6 {
+    display: none !important;
+  }
+  .aboutmain2 .main2 .rightgames .pic7 {
+    display: none !important;
+  }
+  .aboutmain2 .main2 .midtitle {
+    display: flex !important;
+    text-align: center !important;
+    width: 100% !important;
+    min-height: 100% !important;
+  }
+  .aboutmain2 .main2 .midtitle h2 {
+    font-size: 7vw !important;
+  }
+  .aboutmain2 .main2 .midtitle span {
+    font-size: 5vw !important;
+    width: 90% !important;
+  }
+  .aboutmain2 .main2 .midtitle .arrow2 a {
+    font-size: 5vw !important;
+  }
+  .aboutmain2 .main2 .midtitle .arrow2 .arrowbox {
+    font-size: 5vw !important;
+    line-height: 40px !important;
+  }
+  .aboutmain2 .main2 .midtitle .respcont .resppics {
+    display: flex !important;
+    position: relative !important;
+    width: 100% !important;
+    height: 100% !important;
+  }
+  .aboutmain2 .main2 .midtitle .respcont .resppics .pic1 {
+    position: absolute !important;
+    bottom: 25% !important;
+    left: 67% !important;
+    background-image: url(/imgs/abs9.jpg) !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+    background-size: 100% !important;
+    width: 40% !important;
+    height: 111px !important;
+    z-index: 1111 !important;
+  }
+  .aboutmain2 .main2 .midtitle .respcont .resppics .pic2 {
+    position: absolute !important;
+    bottom: 100% !important;
+    left: 60% !important;
+    background-image: url(/imgs/abs10.jpg) !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+    background-size: 100% !important;
+    width: 32% !important;
+    height: 83px !important;
+  }
+  .aboutmain2 .main2 .midtitle .respcont .resppics .pic3 {
+    position: absolute !important;
+    background-image: url(/imgs/rustcover.webp) !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+    background-size: 90% !important;
+    bottom: 40% !important;
+    right: 30% !important;
+    width: 40% !important;
+    height: 111px !important;
+  }
+  .aboutmain2 .main2 .midtitle .respcont .resppics .pic4 {
+    position: absolute !important;
+    background-image: url(/imgs/abs11.jpg) !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+    background-size: 100% !important;
+    bottom: 90% !important;
+    width: 40% !important;
+    height: 111px !important;
+  }
+  .aboutmain2 .main2 .midtitle .respcont .resppics .pic5 {
+    position: absolute !important;
+    background-image: url(/imgs/abs12.jpg) !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+    background-size: 100% !important;
+    bottom: 20% !important;
+    width: 32% !important;
+    height: 83px !important;
+  }
+}
+@media screen and (max-width: 500px) {
+  .lines .abspic {
+    width: 100% !important;
+    height: 310px !important;
+  }
+  .aboutmain2 {
+    height: 850px !important;
+  }
+  .aboutmain2 .main2 {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: center !important;
+  }
+  .aboutmain2 .main2 .midtitle {
+    display: flex !important;
+    text-align: center !important;
+    width: 100% !important;
+    height: 100% !important;
+  }
+  .aboutmain2 .main2 .midtitle .resppics {
+    display: flex !important;
+    position: relative !important;
+    width: 100% !important;
+    height: 100% !important;
+  }
+}
+@media screen and (max-width: 400px) {
+  .aboutmain2 {
+    height: 780px !important;
+  }
+  .aboutmain2 .main2 {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: center !important;
+  }
+  .aboutmain2 .main2 .midtitle {
+    display: flex !important;
+    text-align: center !important;
+    width: 100% !important;
+  }
+  .aboutmain2 .main2 .midtitle .resppics {
+    display: flex !important;
+    position: relative !important;
+    width: 100% !important;
+    height: 100% !important;
+  }
+}
+.aboutmain3 {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.21);
+  background: #17191c;
+  font-family: "Motiva Sans", Sans-serif;
+}
+.aboutmain3 .lines {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 500px;
+}
+.aboutmain3 .lines .title {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 525px;
+  height: 290px;
+}
+.aboutmain3 .lines .title .up {
+  width: 376px;
+}
+.aboutmain3 .lines .title .up h2 {
+  color: #fff;
+  font-size: 45px;
+}
+.aboutmain3 .lines .title .mid {
+  width: 376px;
+}
+.aboutmain3 .lines .title .mid span {
+  color: #fff;
+  font-size: 20px;
+}
+.aboutmain3 .lines .title .down {
+  display: flex;
+  gap: 5px;
+}
+.aboutmain3 .lines .title .down a {
+  color: #2EBFFF;
+  font-size: 20px;
+  font-weight: 500;
+}
+.aboutmain3 .lines .title .down .arrow {
+  color: #2EBFFF;
+  width: 40px;
+  line-height: 22px;
+}
+.aboutmain3 .lines .title .piccover {
+  background-image: url(/imgs/logo-steamworks.svg);
+  background-position: center;
+  background-size: cover;
+  width: 120px;
+  height: 25px;
+  z-index: 1111;
+}
+.aboutmain3 .lines .abspic {
+  position: relative;
+  width: 525px;
+  height: 80%;
+}
+.aboutmain3 .lines .abspic .pic1 {
+  background-image: url(/imgs/cta_hero_community.png);
+  width: 470px;
+  height: 100%;
+  background-position: center;
+  background-size: 100%;
+  background-repeat: no-repeat;
+}
+.aboutmain3 .lines .abspic .pic2 {
+  position: absolute;
+  background-image: url(/imgs/cta_hero_hardware_pt1.png);
+  width: 470px;
+  height: 100%;
+  background-position: center;
+  background-size: 90%;
+  background-repeat: no-repeat;
+}
+.aboutmain3 .lines .abspic .pic3 {
+  position: relative;
+  background-image: url(/imgs/cta_hero_hardware_pt2.png);
+  width: 470px;
+  height: 100%;
+  background-position: center;
+  background-size: 90%;
+  background-repeat: no-repeat;
+  z-index: 11;
+}
+.aboutmain3 .lines .abspic .pic4 {
+  background-image: url(/imgs/cta_hero_steamworks.png);
+  width: 470px;
+  height: 100%;
+  background-position: center;
+  background-size: 100%;
+  background-repeat: no-repeat;
+}
+
+.aboutmain4 {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+  background-color: #141414;
+  overflow: hidden;
+}
+.aboutmain4 .abmaintitle {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  width: 500px;
+  height: 250px;
+  gap: 10px;
+}
+.aboutmain4 .abmaintitle h2 {
+  font-size: 45px;
+  width: 380px;
+  line-height: 1;
+  color: #fff;
+  font-family: "Motiva Sans", Sans-serif;
+}
+.aboutmain4 .abmaintitle span {
+  font-size: 20px;
+  width: 380px;
+  color: #fff;
+  font-family: "Motiva Sans", Sans-serif;
+}
+.aboutmain4 .gridboxprnt {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+}
+.aboutmain4 .gridboxprnt .gridboxes {
+  width: 100%;
+  grid-template-columns: 1fr 1fr 1fr;
+  display: grid;
+  justify-content: center;
+  align-items: center;
+}
+.aboutmain4 .gridboxprnt .gridboxes .box {
+  width: 100%;
+  height: 273px;
+  position: relative;
+}
+.aboutmain4 .gridboxprnt .gridboxes .box:hover .icon {
+  position: relative;
+  background-color: rgb(102, 192, 244);
+  width: 85px;
+  height: 85px;
+  border-radius: 50%;
+  z-index: 1;
+  transition: background-color 600ms ease;
+}
+.aboutmain4 .gridboxprnt .gridboxes .box:hover .border {
+  position: absolute;
+  background-color: rgba(29, 32, 36, 0.9);
+  left: 0;
+  right: 0;
+  z-index: 0;
+}
+.aboutmain4 .gridboxprnt .gridboxes .box .icon {
+  background-color: rgba(62, 62, 62, 0.5);
+  background-image: none;
+  margin: 0 auto -42px;
+  border-radius: 50%;
+  width: 85px;
+  height: 85px;
+  transition: background-image 600ms ease;
+  overflow: hidden;
+  background-repeat: no-repeat;
+  transition: background-color 600ms ease;
+}
+.aboutmain4 .gridboxprnt .gridboxes .box .border {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  background: transparent;
+  border-radius: 30px;
+  padding: 50px 10px 30px;
+  margin-left: 15px;
+  margin-right: 15px;
+  height: calc(100% - 50px);
+  transition: 600ms ease;
+}
+.aboutmain4 .gridboxprnt .gridboxes .box .border .up {
+  text-align: center;
+  font-family: "Motiva Sans", Sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: #ffffff;
+}
+.aboutmain4 .gridboxprnt .gridboxes .box .border .down {
+  text-align: center;
+  font-family: "Motiva Sans", Sans-serif;
+  font-size: 15px;
+  color: #ffffff;
+  width: 232px;
+}
+.aboutmain4 .gridboxprnt .gridboxes .box1 .icon {
+  background-image: url(/imgs/icon-steamchat1.svg);
+  background-position: center;
+  background-size: 50%;
+}
+.aboutmain4 .gridboxprnt .gridboxes .box2 .icon {
+  background-image: url(/imgs/icon-gamehubs2.svg);
+  background-position: center;
+  background-size: 50%;
+}
+.aboutmain4 .gridboxprnt .gridboxes .box3 .icon {
+  background-image: url(/imgs/icon-broadcasts3.svg);
+  background-position: center;
+  background-size: 50%;
+}
+.aboutmain4 .gridboxprnt .gridboxes .box4 .icon {
+  background-image: url(/imgs/icon-steamworkshop4.svg);
+  background-position: center;
+  background-size: 50%;
+}
+.aboutmain4 .gridboxprnt .gridboxes .box5 .icon {
+  background-image: url(/imgs/icon-steammobile5.svg);
+  background-position: center;
+  background-size: 50%;
+}
+.aboutmain4 .gridboxprnt .gridboxes .box6 .icon {
+  background-image: url(/imgs/icon-earlyaccess6.svg);
+  background-position: center;
+  background-size: 50%;
+}
+.aboutmain4 .gridboxprnt .gridboxes .box7 .icon {
+  background-image: url(/imgs/icon-languages7.svg);
+  background-position: center;
+  background-size: 50%;
+}
+.aboutmain4 .gridboxprnt .gridboxes .box8 .icon {
+  background-image: url(/imgs/icon-payment8.svg);
+  background-position: center;
+  background-size: 50%;
+}
+.aboutmain4 .gridboxprnt .gridboxes .box9 .icon {
+  background-image: url(/imgs/icon-controllers9.svg);
+  background-position: center;
+  background-size: 50%;
+}
+.aboutmain4 .gridboxprnt .abfeatures {
+  display: flex;
+  width: 840px;
+  height: 111px;
+}
+.aboutmain4 .gridboxprnt .abfeatures .left {
+  width: 50%;
+}
+.aboutmain4 .gridboxprnt .abfeatures .left h3 {
+  color: #ffffff;
+  font-size: 30px;
+  font-weight: 700;
+  font-family: "Motiva Sans", Sans-serif;
+}
+.aboutmain4 .gridboxprnt .abfeatures .left span {
+  color: #fff;
+  font-size: 20px;
+  font-family: "Motiva Sans", Sans-serif;
+}
+.aboutmain4 .gridboxprnt .abfeatures .right {
+  display: flex;
+  align-items: end;
+  flex-direction: column;
+  width: 50%;
+}
+.aboutmain4 .gridboxprnt .abfeatures .right .btn {
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+  width: 260px;
+  height: 48px;
+  padding-right: 25px;
+  text-align: center;
+  text-transform: uppercase;
+  padding: 15px 50px 15px 25px;
+  border-radius: 3px;
+  filter: drop-shadow(0px 3px 6px rgba(0, 0, 0, 0.16));
+  font-size: 18px;
+  line-height: 1;
+  letter-spacing: 0.03em;
+  text-align: left;
+  position: relative;
+  font-family: "Motiva Sans", Sans-serif;
+  font-weight: normal;
+  background: linear-gradient(to right, #06bfff 50%, #2b74ff 100%);
+  background-size: 200%;
+  background-position: right 0;
+  transition: background-position 300ms ease-in;
+}
+.aboutmain4 .gridboxprnt .abfeatures .right .btn:hover {
+  transition: background-position 300ms ease-in;
+  background: linear-gradient(to right, #06bfff 50%, #2b74ff 100%);
+  background-size: 200%;
+}
+.aboutmain4 .gridboxprnt .abfeatures .right .btn a {
+  color: #fff;
+}
+.aboutmain4 .gridboxprnt .abfeatures .right .btn .img {
+  background-image: url(/imgs/icon-windows.svg);
+  width: 18px;
+  height: 18px;
+}
+.aboutmain4 .gridboxprnt .abfeatures .right .instaler {
+  display: flex;
+  align-items: end;
+  width: 260px;
+  height: 32px;
+}
+.aboutmain4 .gridboxprnt .abfeatures .right .instaler .left {
+  width: 50%;
+}
+.aboutmain4 .gridboxprnt .abfeatures .right .instaler .left span {
+  font-size: 13px;
+  font-weight: 500;
+}
+.aboutmain4 .gridboxprnt .abfeatures .right .instaler .imgs {
+  display: flex;
+  justify-content: end;
+  gap: 5px;
+  width: 50%;
+}
+.aboutmain4 .gridboxprnt .abfeatures .right .instaler .imgs .pic1 {
+  background-image: url(/imgs/icon-windows.svg);
+  width: 16px;
+  height: 16px;
+}
+.aboutmain4 .gridboxprnt .abfeatures .right .instaler .imgs .pic2 {
+  background-image: url(/imgs/icon-macos.svg);
+  width: 16px;
+  height: 16px;
+}
+.aboutmain4 .gridboxprnt .abfeatures .right .instaler .imgs .pic3 {
+  background-image: url(/imgs/icon-steamos.svg);
+  width: 16px;
+  height: 16px;
+}
+.aboutmain4 .gridboxprnt .abfeatures .right .instaler .imgs .pic4 {
+  background-image: url(/imgs/icon-chromeos.svg);
+  width: 16px;
+  height: 16px;
+}
+
+@media screen and (max-width: 860px) {
+  .gridboxes {
+    grid-template-columns: 1fr !important;
+    grid-template-rows: 1fr !important;
+  }
+  .abfeatures {
+    width: 99% !important;
+  }
+}
+@media screen and (max-width: 545px) {
+  .aboutmain4 .abmaintitle h2 {
+    font-size: 8vw !important;
+  }
+  .aboutmain4 .abmaintitle span {
+    text-align: center !important;
+    max-width: 100% !important;
+    font-size: 4.5vw !important;
+    line-height: 1.5 !important;
+  }
+  .gridboxprnt {
+    width: 100% !important;
+  }
+  .gridboxprnt .gridboxes {
+    display: flex !important;
+  }
+  .gridboxprnt .gridboxes .box .icon {
+    position: absolute !important;
+    top: -45px !important;
+    left: 0 !important;
+    right: 0 !important;
+    background-color: rgb(102, 192, 244) !important;
+    z-index: 1 !important;
+  }
+  .gridboxprnt .gridboxes .box .border {
+    background-color: rgba(29, 32, 36, 0.9) !important;
+    z-index: 0 !important;
+  }
+  .abfeatures {
+    flex-direction: column !important;
+    align-items: center !important;
+    height: 300px !important;
+    gap: 15px !important;
+  }
+  .abfeatures .left {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 10px !important;
+    width: 90% !important;
+  }
+  .abfeatures .left h3 {
+    font-size: 7vw !important;
+  }
+  .abfeatures .left span {
+    font-size: 5vw !important;
+  }
+  .abfeatures .right {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 10px !important;
+    width: 99% !important;
+  }
+  .abfeatures .right .btn {
+    width: 95% !important;
+  }
+  .abfeatures .right .instaler {
+    width: 95% !important;
+  }
+}/*# sourceMappingURL=about.css.map */

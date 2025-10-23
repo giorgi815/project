@@ -1,0 +1,1690 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none !important;
+  
+}
+
+header{
+  position: relative;
+  z-index: 1111111;
+  display: flex;
+  justify-content: center;
+    width: 100%;
+    height: 104px;
+    background-color: #171d25;
+    overflow: hidden;
+    .content{
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      width: 950px;
+      height: 104px;
+      nav{
+      display: flex;
+      width: 200px;
+      gap: 15px;
+      margin-top: 8px;
+      z-index: 10000;
+    }
+  .logo{
+    display: flex;
+    background-image: url(https://store.fastly.steamstatic.com/public/shared/images/header/logo_steam.svg?t=962016);
+    background-size: cover;
+    background-position: center;
+    font-size: 14px;
+    width: 176px;
+    height: 44px;
+  }
+    .global{
+      justify-content: end;
+      color: #dcdedf;
+      font-size: 12px;
+      width: 500px;
+      height: 90px;
+      display: flex;
+      vertical-align: top;
+      gap: 10px;
+      line-height: 25px;
+      .instal{
+        line-height: 25px;
+        height: 25px;
+        background-image: url(https://store.fastly.steamstatic.com/public/shared/images/header/btn_header_installsteam_download.png?v=1);
+        padding-left: 35px;
+        padding-right: 9px;
+        background-position: 10px 5px;
+        background-repeat: no-repeat;
+        background-color: #5c7e10;
+      }
+    }
+  }
+  a{
+    color: #dcdedf;
+    font-family: "Motiva Sans", "Twemoji", "Noto Sans", Helvetica, sans-serif;
+  }
+}
+
+.respcont{
+  display: none;
+  width: 100%;
+  height: 20vh;
+   .responsivenav{
+    display: flex;
+    max-height: 50%;
+    width: 100%;
+    background-color: red;
+  }
+}
+
+a:hover {
+      color: white;
+      cursor: pointer;
+}
+
+@media screen and (max-width:1000px) {
+  header{
+    height: 62px;
+  }
+  
+  nav{
+    display: none !important;
+  }
+  .global{
+    display: none !important;
+  }
+  .content{
+    height: 100% !important;
+    display: flex !important;
+    justify-content: center;
+    
+    .logo{
+      width: 140px !important;
+      height: 35px !important;
+    }
+  }
+  
+  .respcont{
+  display: flex;
+  width: 100%;
+  height: 251px;
+   .responsivenav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    max-height: 100%;
+    width: 100%;
+    background: rgba(103, 193, 245, 0.4);
+    background-image: linear-gradient(90deg, rgba(62, 103, 150, 0.918) 11.38%, rgba(58, 120, 177, 0.8) 25.23%, rgb(15, 33, 110) 100%);
+    
+    .tabcont{
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      width: 96%;
+      height: 95%;
+      gap: 5px;
+      span{
+        color: rgb(229, 229, 229);
+        text-shadow: 0px 2px 3px rgba(0, 0, 0, 0.3);
+        font-weight: 600;
+        font-size: 14px;
+      }
+      .tab{
+        height: 30px;
+    }
+    }
+    .searchcont{
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border: 1px solid rgba(0, 0, 0, 0.3);
+      height: 27px;
+      width: 100%;
+      box-shadow: 1px 1px 0px rgba(255, 255, 255, 0.2);
+      color: #fff;
+      padding: 0px 6px;
+      outline: none;
+      border-radius: 3px;
+      background-color: #316282;
+      button{
+        position: absolute;
+        right: -0.5px;
+        border-radius: 3px;
+        border: 0px;
+        background-image: url(/imgs/search_icon_btn.png);
+      }
+      input{
+       background: transparent;
+       border: none;
+       outline: none;
+       color: white;
+      }
+      ::placeholder{
+        color: #0e1c25;
+        text-shadow: 1px 1px 0px rgba(255, 255, 255, 0.1);
+        font-style: italic;
+        font-size: 14px;
+      }
+    
+    }
+  }
+}
+
+}
+
+
+.aboutmain{
+  display: flex;
+  overflow: hidden;
+  justify-content: center;
+  width: 100%;
+  height: 700px;
+  font-family: "Motiva Sans", Sans-serif;
+    font-weight: 500;
+    background: #1D2024;
+    color: #fff;
+  .mainbox{
+    display: flex;
+    justify-content: center;
+    width: 1130px;
+    .title{
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 15px;
+      width: 50%;
+      height: 75%;
+      .up{
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        .background1{
+          position: absolute;
+              left: 0;
+              right: 40%;
+              top: -40%;
+              height: 400px;
+              background-image: radial-gradient(circle closest-side, rgba(0, 111, 255, 0.13), transparent);
+              background-size: 100%;
+              background-repeat: no-repeat;
+              background-position: center center;
+          z-index: 1000;
+      }
+        .img{
+          background-image: url(/imgs/logo_steam.svg);
+          background-position: center;
+          background-size: 99%;
+          background-repeat: no-repeat;
+          width: 240px;
+          height: 95px;
+          z-index: 1000;
+        }
+        .subtitle{
+          width: 485px;
+          font-size: 24px;
+          font-weight: 200;
+          color: #fff;
+        }
+        .onlinestats{
+          display: flex;
+          width: 315px;
+          justify-content: space-between;
+          .uleft{
+            width: 120px;
+            .lup{
+              font-size: 11px;
+              letter-spacing: 1px;
+              color: #AEAEAE;
+              font-weight: 500;
+              text-transform: uppercase;
+            }
+            .ldown{
+              
+            }
+          }
+          .uright{
+            width: 120px;
+            .rup{
+              font-size: 11px;
+              letter-spacing: 1px;
+              color: #AEAEAE;
+              font-weight: 500;
+              text-transform: uppercase;
+            }
+            .rdown{
+
+            }
+          }
+        }
+        .uleft{
+          .lup{
+
+          }
+          .ldown{
+            font-size: 24px;
+            color: #fff;
+          }
+          }
+          .uright{
+            .rup{
+
+            }
+            .rdown{
+              font-size: 24px;
+              color: #fff;
+            }
+          }
+        
+      }
+      .down{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        .dup{
+          display: flex;
+          justify-content: space-between;
+          text-align: center;
+          width: 260px;
+          height: 48px;
+          padding-right: 25px;
+          text-align: center;
+          text-transform: uppercase;
+          padding: 15px 50px 15px 25px;
+          border-radius: 3px;
+          filter: drop-shadow(0px 3px 6px rgba(0, 0, 0, 0.16));
+          font-size: 18px;
+          line-height: 1;
+          letter-spacing: 0.03em;
+          text-align: left;
+          z-index: 1111;
+          position: relative;
+          font-family: "Motiva Sans", Sans-serif;
+          font-weight: normal;
+          background: linear-gradient(to right, #06bfff 50%, #2b74ff 100%);
+          background-size: 200%;
+          background-position: right 0;
+          transition: background-position 300ms ease-in;
+          background-size: 200%;
+          background-position: right 0;
+          transition: background-position 300ms ease-in;
+          &:hover{
+            transition: background-position 300ms ease-in;
+            background: linear-gradient(to right, #06bfff 50%, #2b74ff 100%);
+            background-size: 200%;
+          }
+          a{
+            text-transform: uppercase;
+            font-size: 18px;
+            line-height: 1;
+            letter-spacing: 0.03em;
+            text-align: left;
+            color: #fff;
+          }
+          .img{
+            background-image: url(/imgs/icon-windows.svg);
+            width: 18px;
+            height: 18px;
+          }
+        }
+        .ddown{
+          display: flex;
+          justify-content: space-between;
+          width: 53%;
+          .dleft{
+            span{
+              color: #fff;
+              font-size: 12px;
+              line-height: 20px;
+            }
+          }
+          .dright{
+            display: flex;
+            gap: 10px;
+            .pic1{
+              background-image: url(/imgs/icon-macos.svg);
+              width: 16px;
+              height: 16px;
+            }
+            .pic2{
+              background-image: url(/imgs/icon-steamos.svg);
+              width: 16px;
+              height: 16px;
+            }
+            .pic3{
+              background-image: url(/imgs/icon-chromeos.svg);
+              width: 16px;
+              height: 16px;
+            }
+          }
+        }
+
+      }
+      
+    }
+    .vd{
+      position: relative;
+      width: 750px;
+      .video{
+        position: absolute;
+        bottom: 100px;
+        width: 750px;
+        height: 100%;
+      }
+      .background{
+        position: absolute;
+            background-image: radial-gradient(ellipse farthest-side, rgba(0, 111, 255, 0.15), transparent);
+            width: 880px;
+            height: 100%;
+            z-index: 11;
+            bottom: 10%;
+            right: -25%;
+            z-index: 1;
+      }
+    }
+  }
+}
+
+.aboutmain2{
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 800px;
+  background: #1D2024;
+  font-family: "Motiva Sans", Sans-serif;
+  .btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+    height: 43px;
+    a{
+      color: #6B6B6B;
+      font-size: 13px;
+      font-weight: 600;
+      z-index: 1;
+      letter-spacing: 1px;
+      
+    }
+    .arrow{
+    border: 1px solid #707070;
+    width: 11px;
+    height: 11px;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+    }
+  }
+    .main2{
+      display: flex;
+      justify-content: space-between;
+      gap: 100px;
+      width: 100%;
+      height: 100%;
+      position: relative;
+      .abspic{
+        z-index: 0;
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        background-image: radial-gradient(ellipse farthest-side, rgba(0, 111, 255, 0.15), transparent);
+        background-position: center center;
+        background-size: 100%;
+        top: -15%;
+        bottom: -20%;
+        left: 0;
+        right: 0;
+      }
+      
+        .leftgames{
+          width: 30%;
+          position: relative;
+          .pic1{
+            position: absolute;
+            background-image: url(/imgs/abs1.jpg);
+            background-position: center;
+            background-size: cover;
+            width: 130px;
+            height: 48px;
+            right: -40px;
+            top: 100px;
+            bottom: auto;
+            box-shadow: 0px 3px 10px 0px rgba(0, 0, 0, 0.75);
+            transform: translate3d(auto, auto, auto);
+          }
+            .pic2{
+              position: absolute;
+              background-image: url(/imgs/abs2.jpg);
+              background-position: center;
+              background-size: cover;
+              width: 180px;
+              height: 67px;
+              right: 180px;
+              top: 120px;
+              bottom: auto;
+              box-shadow: 0px 3px 10px 0px rgba(0, 0, 0, 0.75);
+            }
+              .pic3{
+                position: absolute;
+                background-image: url(/imgs/abs3.jpg);
+                background-position: center;
+                background-size: cover;
+                width: 110px;
+                height: 41px;
+                right: 300px;
+                top: 200px;
+                bottom: auto;
+                box-shadow: 0px 3px 10px 0px rgba(0, 0, 0, 0.75);
+              }
+                .pic4{
+                  position: absolute;
+                  background-image: url(/imgs/abs4.jpg);
+                  background-position: center;
+                  background-size: cover;
+                  width: 220px;
+                  height: 82px;
+                  right: 40px;
+                  top: 280px;
+                  bottom: auto;
+                  box-shadow: 0px 3px 10px 0px rgba(0, 0, 0, 0.75);
+                }
+                  .pic5{
+                    position: absolute;
+                    background-image: url(/imgs/abs5.jpg);
+                    background-position: center;
+                    background-size: cover;
+                    width: 110px;
+                    height: 41px;
+                    right: 300px;
+                    top: 420px;
+                    bottom: auto;
+                    box-shadow: 0px 3px 10px 0px rgba(0, 0, 0, 0.75);
+                  }
+                    .pic6{
+                      position: absolute;
+                      background-image: url(/imgs/abs6.jpg);
+                      background-position: center;
+                      background-size: cover;
+                      width: 220px;
+                      height: 82px;
+                      right: 10px;
+                      top: 470px;
+                      bottom: auto;
+                      box-shadow: 0px 3px 10px 0px rgba(0, 0, 0, 0.75);
+                    }
+                      .pic7{
+                        position: absolute;
+                         background-image: url(/imgs/abs7.jpg);
+                         background-position: center;
+                         background-size: cover;
+                         width: 180px;
+                         height: 67px;
+                         right: 250px;
+                         top: 530px;
+                         bottom: auto;
+                         left: auto;
+                         box-shadow: 0px 3px 10px 0px rgba(0, 0, 0, 0.75);
+                      }
+                        .pic8{
+                          position: absolute;
+                          right: -10px;
+                          top: 610px;
+                          bottom: auto;
+                          left: unset;
+                           background-image: url(/imgs/abs8.jpg);
+                           background-position: center;
+                           background-size: cover;
+                           width: 110px;
+                           height: 41px;
+                           box-shadow: 0px 3px 10px 0px rgba(0, 0, 0, 0.75);
+                        }
+                        
+        }
+
+        .midtitle{
+          display: flex;
+          overflow: hidden;
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;
+          gap: 15px;
+          width: 673px;
+          height: 623px;
+          z-index: 100;
+          h2{
+            font-size: 45px;
+            font-weight: 700;
+            color: #fff;
+          }
+          span{
+            text-align: center;
+            font-size: 20px;
+            width: 450px;
+            color: #fff;
+          }
+          .arrow2{
+            display: flex;
+            gap: 10px;
+            a{
+            font-size: 20px;
+            color: #2EBFFF;
+            font-weight: 500;
+            
+          }
+          .arrowbox{
+            font-size: 20px;
+            font-weight: 500;
+            color: #2EBFFF;
+            line-height: 21px;
+            cursor: pointer;
+          }
+          }
+        }
+
+          .rightgames{
+            position: relative;
+            width: 30%;
+             .pic1{
+              position: absolute;
+              background-image: url(/imgs/abs9.jpg);
+              background-position: center;
+              background-size: cover;
+              width: 130px;
+              height: 48px;
+              left: -40px;
+              top: 100px;
+              bottom: auto;
+              box-shadow: 0px 3px 10px 0px rgba(0, 0, 0, 0.75);
+            }
+            .pic2{
+              position: absolute;
+              background-image: url(/imgs/abs10.jpg);
+              background-position: center;
+              background-size: cover;
+              width: 180px;
+              height: 67px;
+              box-shadow: 0px 3px 10px 0px rgba(0, 0, 0, 0.75);
+              left: 180px;
+              top: 120px;
+              bottom: auto;
+            }
+              .pic3{
+                position: absolute;
+                background-image: url(/imgs/abs11.jpg);
+                background-position: center;
+                background-size: cover;
+                width: 110px;
+                height: 41px;
+                left: 300px;
+                top: 250px;
+                bottom: auto;
+                box-shadow: 0px 3px 10px 0px rgba(0, 0, 0, 0.75);
+              }
+                .pic4{
+                  position: absolute;
+                  background-image: url(/imgs/rustcover.webp);
+                  background-position: center;
+                  background-size: cover;
+                  width: 220px;
+                  height: 92px;
+                  left: 40px;
+                  top: 280px;
+                  bottom: auto;
+                  box-shadow: 0px 3px 10px 0px rgba(0, 0, 0, 0.75);
+                }
+                  .pic5{
+                    position: absolute;
+                    background-image: url(/imgs/abs12.jpg);
+                    background-position: center;
+                    background-size: cover;
+                    width: 110px;
+                    height: 41px;
+                    left: 290px;
+                    top: 450px;
+                    bottom: auto;
+                    box-shadow: 0px 3px 10px 0px rgba(0, 0, 0, 0.75);
+                  }
+                    .pic6{
+                      position: absolute;
+                       background-image: url(/imgs/abs13.jpg);
+                       background-position: center;
+                       background-size: cover;
+                       width: 220px;
+                       height: 82px;
+                       left: 0;
+                       top: 500px;
+                       bottom: auto;
+                       box-shadow: 0px 3px 10px 0px rgba(0, 0, 0, 0.75);
+                    }
+                      .pic7{
+                        position: absolute;
+                         background-image: url(/imgs/abs14.jpg);
+                         background-position: center;
+                         background-size: cover;
+                         width: 180px;
+                         height: 67px;
+                         left: 250px;
+                         top: 580px;
+                         bottom: auto;
+                         box-shadow: 0px 3px 10px 0px rgba(0, 0, 0, 0.75);
+                      }
+                        
+          }
+
+
+    }
+
+    
+}
+
+.leftgames{
+  .pic1{
+    animation: fade1 forwards;
+    animation-timeline: view();
+  }
+  .pic2{
+    animation: fade2 forwards;
+    animation-timeline: view();
+  }
+  .pic4{
+    animation: fade4 forwards;
+    animation-timeline: view();
+  }
+  .pic6{
+    animation: fade6 forwards;
+    animation-timeline: view();
+  }
+ 
+}
+
+.rightgames{
+  .pic1{
+    animation: fade1 forwards;
+    animation-timeline: view();
+  }
+  .pic2{
+    animation: fade2 forwards;
+    animation-timeline: view();
+  }
+  
+  .pic4{
+    animation: fade4 forwards;
+    animation-timeline: view();
+  }
+  
+  .pic6{
+    animation: fade6 forwards;
+    animation-timeline: view();
+  }
+}
+
+
+
+@keyframes fade1 {
+  from{bottom: 5%; opacity: 1;}
+  to{top: 1%; opacity: 0.7;}
+}
+
+@keyframes fade2 {
+  from{bottom: 7%; opacity: 1;}
+  to{top: 1%; opacity: 0.7;}
+}
+
+@keyframes fade4 {
+  from{bottom: 30%; opacity: 1;}
+  to{top: 15%; opacity: 0.7;}
+}
+
+@keyframes fade6 {
+  from{bottom: 80%; opacity: 1;}
+  to{top: 40%; opacity: 0.7;}
+}
+
+@keyframes fade7 {
+  from{bottom: 800px; opacity: 1;}
+  to{top: 800px; opacity: 0.7;}
+}
+
+@media screen and (max-width: 1800px) {
+  .main2{
+    overflow: hidden !important;
+  }
+}
+
+@media screen and (max-width: 1070px) {
+  .mainbox{
+    width: 80% !important;
+  }
+  .up{
+    width: 50% !important;
+    .subtitle{
+      font-size: 18px !important;
+      z-index: 10000 !important;
+      width: 350px !important;
+    }
+  }
+  .vd{
+    width: 135% !important;
+    .video{
+      width: 135% !important;
+    }
+  }
+  footer{
+    display: none;
+  }
+
+  .gridboxprnt{
+    max-width: 100% !important;
+    align-items: center !important;
+    .gridboxes{
+      width: 110% !important;
+      grid-template-columns: repeat(auto-fit,300px) !important;
+      
+    }
+  }
+ 
+  .lines{
+    .title{
+    .up{
+      h2{
+        font-size: 5vw !important;
+      }
+    }
+    .mid{
+      span{
+        font-size: 2vw !important;
+      }
+    }
+    .down{
+      a{
+        font-size: 2vw !important;
+      }
+    }
+  }
+
+  .abspic{
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    width: 50% !important;
+    .pic1{
+      width: 100% !important;
+    }
+    .pic2{
+      width: 90% !important;
+    }
+    .pic3{
+      width: 90% !important;
+    }
+    .pic4{
+      width: 100% !important;
+    }
+  }
+  }
+  
+  
+}
+
+@media screen and (max-width: 770px) {
+  .aboutmain{
+    height: 1100px;
+  }
+  .mainbox{
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    order: 2 !important;
+    width: 100% !important;
+    height: 70% !important;
+  } 
+
+  .title{
+    order: 1 !important;
+    width: 90% !important;
+    .up{
+      width: 100% !important;
+      .subtitle{
+        width: 100% !important;
+        font-size: 5vw !important;
+      }
+      .img{
+        width: 70% !important;
+        height: 120px !important;
+      }
+      .onlinestats{
+        width: 100% !important;
+        .uleft{
+          width: 50% !important;
+          .lup{
+            width: 50% !important;
+            span{
+            width: 100% !important;
+            font-size: 3vw !important;
+            }
+          }
+          .ldown{
+            width: 50% !important;
+            span{
+            width: 100% !important;
+              font-size: 5vw;
+            }
+          }
+        }
+        .uright{
+          width: 50% !important;
+          .rup{
+            width: 100% !important;
+          }
+            .rup{
+              span{
+                width: 100% !important;
+                font-size: 3vw !important;
+              }
+            }
+            .rdown{
+              width: 100% !important;
+              span{
+                width: 100% !important;
+                font-size: 5vw !important;
+              }
+            }
+          
+        }
+      }
+    }
+    .down{
+      .dup{
+        display: flex !important;
+        align-items: center !important;
+        width: 100% !important;
+        a{
+          font-size: 3vw !important;
+        }
+      }
+      .ddown{
+        .dleft{
+          span{
+            font-size: 3vw !important;
+          }
+        }
+        .dright{
+          .pic1{
+
+          }
+          .pic2{
+
+          }
+          .pic3{
+
+          }
+        }
+      }
+    }
+  }
+  .background1{
+    display: none !important;
+  }
+  .vd{
+    margin-right: 40% !important;
+    width: 100% !important;
+    .video{
+      position: static !important;
+      width: 120% !important;
+    }
+  }
+    
+  
+}
+
+@media screen and (max-width: 1340px) {
+  .midtitle{
+    h2{
+      font-size: 30px !important;
+    }
+    span{
+      font-size: 15px !important;
+      width: 300px !important;
+    }
+    a{
+      font-size: 15px !important;
+    }
+  }
+}
+
+@media screen and (max-width: 795px) {
+  .lines{
+    flex-direction: column !important;
+    height: 100% !important;
+    .title{
+      width: 90% !important;
+      height: auto !important;
+      .up{
+        width: 100%;
+        h2{
+          font-size: 8.4vw !important;
+        }
+      }
+      .mid{
+        width: 100% !important;
+          span{
+            font-size: 5vw !important;
+            text-align: center !important;
+          }
+      }
+      .down{
+        width: 100% !important;
+        a{
+          font-size: 5vw !important;
+        }
+      }
+    }
+    .abspic{
+        width: 100% !important;
+        height: 500px !important;
+        .pic1{
+          width: 100% !important;
+          height: 100% !important;
+          background-size: 75% !important;
+        }
+        .pic2{
+          position: static !important;
+          width: 100% !important;
+          height: 100% !important;
+          background-image: url(/imgs/cta_hero_hardware.png) !important;
+          background-size: 75% !important;
+        }
+        .pic3{
+          display: none !important;
+          position: static !important;
+          width: 100% !important;
+          background-image: none !important;
+        }
+        .pic4{
+          width: 100% !important;
+          height: 100% !important;
+          background-size: 75% !important;
+        }
+      }
+  }
+    .aboutmain3:nth-child(2){
+      display: flex !important;
+      order: 1 !important;
+    }
+
+    .aboutmain2{
+      height: 1000px !important;
+    
+      .main2{
+        display: flex !important;
+        flex-direction: column  !important;
+        justify-content: center !important;
+        align-items: center !important;
+        .leftgames{
+          display: none !important;
+        }
+        .rightgames{
+          position: static !important;
+          width: 100% !important;
+          .pic1{
+            display: none !important;
+          }
+          .pic2{
+            display: none !important;
+          }
+          .pic3{
+            display: none !important;
+          }
+          .pic4{
+            display: none !important;
+          }
+          .pic5{
+            display: none !important;
+          }
+          .pic6{
+            display: none !important;
+          }
+          .pic7{
+            display: none !important;
+          }
+        }
+        .midtitle{
+          display: flex !important;
+          text-align: center !important;
+          width: 100% !important;
+          min-height: 100% !important;
+          h2{
+            font-size: 7vw !important;
+          }
+          span{
+            font-size: 5vw !important;
+            width: 90% !important;
+          }
+          .arrow2{
+            a{
+              font-size: 5vw !important;
+            }
+            .arrowbox{
+              font-size: 5vw !important;
+              line-height: 40px !important;
+            }
+          }
+
+          .respcont{
+          .resppics{
+            display: flex !important;
+            position: relative !important;
+            width: 100% !important;
+            height: 100% !important;
+            
+            .pic1{
+              position: absolute !important;
+              bottom: 25% !important;
+              left: 67% !important;
+              background-image: url(/imgs/abs9.jpg) !important;
+              background-position: center !important;
+              background-repeat: no-repeat !important;
+              background-size: 100% !important;
+              width: 40% !important;
+              height: 111px !important;
+              z-index: 1111 !important;
+            }
+            .pic2{
+              position: absolute !important;
+              bottom: 100% !important;
+              left: 60% !important;
+              background-image: url(/imgs/abs10.jpg) !important;
+              background-position: center !important;
+              background-repeat: no-repeat !important;
+              background-size: 100% !important;
+              width: 32% !important;
+              height: 83px !important;
+            }
+            .pic3{
+              position: absolute !important;
+              background-image: url(/imgs/rustcover.webp) !important;
+              background-position: center !important;
+              background-repeat: no-repeat !important;
+              background-size: 90% !important;
+              bottom: 40% !important;
+              right: 30% !important;
+              width: 40% !important;
+              height: 111px !important;
+            }
+            .pic4{
+              position: absolute !important;
+              background-image: url(/imgs/abs11.jpg) !important;
+              background-position: center !important;
+              background-repeat: no-repeat !important;
+              background-size: 100% !important;
+              bottom: 90% !important;
+              width: 40% !important;
+              height: 111px !important;
+            }
+            .pic5{
+              position: absolute !important;
+              background-image: url(/imgs/abs12.jpg) !important;
+              background-position: center !important;
+              background-repeat: no-repeat !important;
+              background-size: 100% !important;
+              bottom: 20% !important;
+              width: 32% !important;
+              height: 83px !important;
+            }
+          }
+          }
+
+        }
+      }
+      }
+}
+
+@media screen and (max-width: 500px) {
+ .lines{
+    .title{
+      .up{
+        h2{
+        }
+      }
+      .mid{
+          span{
+          }
+      }
+      .down{
+        a{
+        }
+      }
+    }
+    .abspic{
+        width: 100% !important;
+        height: 310px !important;
+        .pic1{
+        }
+        .pic2{
+        }
+        .pic3{
+        .pic4{
+        }
+      }
+  }
+}
+
+
+.aboutmain2{
+      height: 850px !important;
+    
+      .main2{
+        display: flex !important;
+        flex-direction: column  !important;
+        justify-content: center !important;
+        align-items: center !important;
+        .midtitle{
+          display: flex !important;
+          text-align: center !important;
+          width: 100% !important;
+          height: 100% !important;
+         
+          .resppics{
+            display: flex !important;
+            position: relative !important;
+            width: 100% !important;
+            height: 100% !important;
+          }
+        }
+      }
+      }
+
+      
+}
+
+@media screen and (max-width: 400px) {
+  .aboutmain2{
+      height: 780px !important;
+    
+      .main2{
+        display: flex !important;
+        flex-direction: column  !important;
+        justify-content: center !important;
+        align-items: center !important;
+        .midtitle{
+          display: flex !important;
+          text-align: center !important;
+          width: 100% !important;
+         
+          .resppics{
+            display: flex !important;
+            position: relative !important;
+            width: 100% !important;
+            height: 100% !important;
+          }
+        }
+      }
+      }
+}
+
+
+.aboutmain3{
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  width: 100%;
+  background: rgba(0, 0, 0, .21);
+  background: #17191c;
+  font-family: "Motiva Sans", Sans-serif;
+  .lines{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 500px;
+    .title{
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      width: 525px;
+      height: 290px;
+      .up{
+        width: 376px;
+        h2{
+          color: #fff;
+          font-size: 45px;
+        }
+      }
+      .mid{
+        width: 376px;
+        span{
+          color: #fff;
+          font-size: 20px;
+        }
+      }
+      .down{
+        display: flex;
+        gap: 5px;
+        a{
+          color: #2EBFFF;
+          font-size: 20px;
+          font-weight: 500;
+        }
+        .arrow{
+          color: #2EBFFF;
+          width: 40px;
+          line-height: 22px;
+        }
+      }
+      .piccover{
+        background-image: url(/imgs/logo-steamworks.svg);
+        background-position: center;
+        background-size: cover;
+        width: 120px;
+        height: 25px;
+        z-index: 1111;
+      }
+    }
+      .abspic{
+        position: relative;
+        width: 525px;
+        height: 80%;
+        .pic1{
+          background-image: url(/imgs/cta_hero_community.png);
+          width: 470px;
+          height: 100%;
+          background-position: center;
+          background-size: 100%;
+          background-repeat: no-repeat;
+        }
+        .pic2{
+          position: absolute;
+          background-image: url(/imgs/cta_hero_hardware_pt1.png);
+          width: 470px;
+          height: 100%;
+          background-position: center;
+          background-size: 90%;
+          background-repeat: no-repeat;
+        }
+        .pic3{
+          position: relative;
+          background-image: url(/imgs/cta_hero_hardware_pt2.png);
+          width: 470px;
+          height: 100%;
+          background-position: center;
+          background-size: 90%;
+          background-repeat: no-repeat;
+          z-index: 11;
+        }
+        .pic4{
+          background-image: url(/imgs/cta_hero_steamworks.png);
+          width: 470px;
+          height: 100%;
+          background-position: center;
+          background-size: 100%;
+          background-repeat: no-repeat;
+        }
+      }
+    
+  }
+ 
+}
+
+.aboutmain4{
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+  background-color: #141414;
+  overflow: hidden;
+  .abmaintitle{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    width: 500px;
+    height: 250px;
+    gap: 10px;
+    h2{
+      font-size: 45px;
+      width: 380px;
+      line-height: 1;
+      color: #fff;
+      font-family: "Motiva Sans", Sans-serif;
+    }
+    span{
+      font-size: 20px;
+      width: 380px;
+      color: #fff;
+      font-family: "Motiva Sans", Sans-serif;
+    }
+  }
+  .gridboxprnt{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+  .gridboxes{
+    width: 100%;
+    grid-template-columns: 1fr 1fr 1fr;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    .box{
+      width: 100%;
+      height: 273px;
+      position: relative;
+      
+      &:hover{
+        .icon{
+          position: relative;
+          background-color: rgb(102, 192, 244);
+          width: 85px;
+          height: 85px;
+          border-radius: 50%;
+          z-index: 1;
+          transition: background-color 600ms ease;
+        }
+        .border{
+          position: absolute;
+          background-color: rgba(29, 32, 36, 0.9);
+          left: 0;
+          right: 0;
+          z-index: 0;
+        }
+      }
+      .icon{
+        background-color: rgba(62, 62, 62, .5);
+        background-image: none;
+        margin: 0 auto -42px;
+        border-radius: 50%;
+        width: 85px;
+        height: 85px;
+        transition: background-image 600ms ease;
+        overflow: hidden;
+        background-repeat: no-repeat;
+        transition: background-color 600ms ease;
+      } 
+      .border{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        background: transparent;
+        border-radius: 30px;
+        padding: 50px 10px 30px;
+        margin-left: 15px;
+        margin-right: 15px;
+        height: calc(100% - 50px);
+        transition:  600ms ease;
+        .up{
+          text-align: center;
+          font-family: "Motiva Sans", Sans-serif;
+          font-size: 20px;
+          font-weight: 700;
+          color: #ffffff;
+          
+        }
+        .down{
+          text-align: center;
+          font-family: "Motiva Sans", Sans-serif;
+          font-size: 15px;
+          color: #ffffff;
+          width: 232px;
+        }
+      }
+    }
+
+    .box1{
+      .icon{
+        background-image: url(/imgs/icon-steamchat1.svg);
+        background-position: center;
+        background-size: 50%;
+        
+      }
+    }
+
+    .box2{
+      .icon{
+        background-image: url(/imgs/icon-gamehubs2.svg);
+        background-position: center;
+        background-size: 50%;
+      }
+    }
+
+    .box3{
+      .icon{
+        background-image: url(/imgs/icon-broadcasts3.svg);
+        background-position: center;
+        background-size: 50%;
+      }
+    }
+
+    .box4{
+      .icon{
+        background-image: url(/imgs/icon-steamworkshop4.svg);
+        background-position: center;
+        background-size: 50%;
+      }
+    }
+
+    .box5{
+      .icon{
+        background-image: url(/imgs/icon-steammobile5.svg);
+        background-position: center;
+        background-size: 50%;
+      }
+    }
+
+    .box6{
+      .icon{
+        background-image: url(/imgs/icon-earlyaccess6.svg);
+        background-position: center;
+        background-size: 50%;
+      }
+    }
+
+    .box7{
+      .icon{
+        background-image: url(/imgs/icon-languages7.svg);
+        background-position: center;
+        background-size: 50%;
+      }
+    }
+
+    .box8{
+      .icon{
+        background-image: url(/imgs/icon-payment8.svg);
+        background-position: center;
+        background-size: 50%;
+      }
+    }
+
+    .box9{
+      .icon{
+        background-image: url(/imgs/icon-controllers9.svg);
+        background-position: center;
+        background-size: 50%;
+      }
+    }
+  }
+  .abfeatures{
+    display: flex;
+    width: 840px;
+    height: 111px;
+    .left{
+      width: 50%;
+      h3{
+        color: #ffffff;
+        font-size: 30px;
+        font-weight: 700;
+        font-family: "Motiva Sans", Sans-serif;
+      }
+      span{
+        color: #fff;
+        font-size: 20px;
+        font-family: "Motiva Sans", Sans-serif;
+      }
+    }
+    .right{
+      display: flex;
+      align-items: end;
+      flex-direction: column;
+      width: 50%;
+      .btn{
+        display: flex;
+        justify-content: space-between;
+        text-align: center;
+        width: 260px;
+        height: 48px;
+        padding-right: 25px;
+        text-align: center;
+        text-transform: uppercase;
+        padding: 15px 50px 15px 25px;
+        border-radius: 3px;
+        filter: drop-shadow(0px 3px 6px rgba(0, 0, 0, 0.16));
+        font-size: 18px;
+        line-height: 1;
+        letter-spacing: 0.03em;
+        text-align: left;
+        position: relative;
+        font-family: "Motiva Sans", Sans-serif;
+        font-weight: normal;
+        background: linear-gradient(to right, #06bfff 50%, #2b74ff 100%);
+        background-size: 200%;
+        background-position: right 0;
+        transition: background-position 300ms ease-in;
+        &:hover{
+          transition: background-position 300ms ease-in;
+          background: linear-gradient(to right, #06bfff 50%, #2b74ff 100%);
+        background-size: 200%;
+        }
+        a{
+        color: #fff;
+      }
+      .img{
+        background-image: url(/imgs/icon-windows.svg);
+        width: 18px;
+        height: 18px;
+      }
+      }
+      
+      .instaler{
+        display: flex;
+        align-items: end;
+        width: 260px;
+        height: 32px;
+        .left{
+          width: 50%;
+          span{
+            font-size: 13px;
+            font-weight: 500;
+          }
+        }
+        .imgs{
+          display: flex;
+          justify-content: end;
+          gap: 5px;
+          width: 50%;
+          .pic1{
+            background-image: url(/imgs/icon-windows.svg);
+            width: 16px;
+            height: 16px;
+          }
+
+          .pic2{
+            background-image: url(/imgs/icon-macos.svg);
+            width: 16px;
+            height: 16px;
+          }
+          .pic3{
+            background-image: url(/imgs/icon-steamos.svg);
+            width: 16px;
+            height: 16px;
+          }
+          .pic4{
+            background-image: url(/imgs/icon-chromeos.svg);
+            width: 16px;
+            height: 16px;
+          }
+        }
+      }
+    }
+  }
+  }
+}
+
+@media screen and (max-width: 860px) {
+  .gridboxes{
+    grid-template-columns: 1fr !important;
+    grid-template-rows: 1fr !important;
+  }
+  .abfeatures{
+    width: 99% !important;
+  }
+}
+
+@media screen and (max-width: 545px) {
+  .aboutmain4{
+    .abmaintitle{
+      h2{
+        font-size: 8vw !important;
+      }
+      span{
+        text-align: center !important;
+        max-width: 100% !important;
+        font-size: 4.5vw !important;
+        line-height: 1.5 !important;
+      }
+    }
+  }
+  .gridboxprnt{
+    width: 100% !important;
+    .gridboxes{
+      display: flex !important;
+    .box{
+      .icon{
+        position: absolute !important;
+        top: -45px !important;
+        left: 0 !important;
+        right: 0 !important;
+        background-color: rgb(102, 192, 244) !important;
+        z-index: 1 !important;
+      }
+      .border{
+        background-color: rgba(29, 32, 36, 0.9) !important;
+        z-index: 0 !important;
+      }
+    }
+  }
+  }
+  
+  .abfeatures{
+    flex-direction: column !important;
+    align-items: center !important;
+    height: 300px !important;
+    gap: 15px !important;
+    .left{
+      display: flex !important;
+      flex-direction: column !important;
+      gap: 10px !important;
+      width: 90% !important;
+      h3{
+        font-size: 7vw !important;
+      }
+      span{
+        font-size: 5vw !important;
+      }
+    }
+    .right{
+      display: flex !important;
+      flex-direction: column !important;
+      gap: 10px !important;
+      width: 99% !important;
+      .btn{
+        width: 95% !important;
+      }
+      .instaler{
+        width: 95% !important;
+      }
+    }
+  }
+}

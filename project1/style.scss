@@ -1,0 +1,2638 @@
+.main1{
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  height: 520px;
+  position: relative;
+  overflow: hidden;
+     .video{
+      position: absolute;
+      min-width: 100%;
+      z-index: -1;
+      min-height: 100%;
+      transform: translate(-50%, -50%);
+      top: 50%;
+      left: 50%;
+      
+    }
+ 
+   
+  .menucont{
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    width: 100%;
+    height: 60px;
+    .storemenu{
+      display: flex;
+      align-items: center;
+      width: 960px;
+      height: 35px;
+      background: linear-gradient(90deg, rgba(62, 103, 150, 0.919) 11.38%, rgba(58, 120, 177, 0.8) 25.23%, rgb(15, 33, 110) 100%);
+      box-shadow: 0 0 3px rgba(0, 0, 0, 0.4);
+      .spacer{
+        width: 160px;
+      }
+      .nav2{
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+        width: 65%;
+        position: relative;
+        .sm1{
+          &:nth-child(1){
+            height: 35px;
+            margin-bottom: -10px;
+          }
+          &:hover{
+            display: flex;
+            .dropdown1{
+              display: flex;
+              font-size: 13px;
+              flex-direction: column;
+              align-items: center;
+              justify-content: center;
+              font-size: 12px;
+              gap: 10px;
+              text-shadow: 0px 2px 3px rgba(0, 0, 0, 0.3);
+              a{
+                width: 85%;
+              }
+            }
+            
+          }
+        }
+
+        
+        .dropdown1{
+          position: absolute;
+          display: none;
+          background: linear-gradient(90deg, rgba(33, 162, 255, 0.1) 1.89%, rgba(50, 50, 51, 0) 50%), linear-gradient(180deg, #575860 11.6%, #3A4852 54.73%, #2C2D34 100%);
+          font-family: Arial, Helvetica, sans-serif;
+          width: 200px;
+          height: 130px;
+          transition: 2s;
+          top: 30px;
+          left: -0.1px;
+        }
+
+        .sm2{
+          &:nth-child(2){
+            height: 35px;
+            margin-bottom: -10px;
+          }
+          &:hover{
+            .dropdown2{
+              display: flex;
+              font-size: 12px;
+              font-weight: 400;
+              gap: 10px;
+              justify-content: center;
+              align-items: center;
+              .horizontalline{
+                width: 1px;
+                height: 90%;
+                background: linear-gradient(90deg, rgba(22, 21, 1, 0.3), transparent);
+              }
+              span{
+                color: #2EBFFF;
+                text-shadow: 0px 2px 3px rgba(0, 0, 0, 0.3);
+                font-weight: 800;
+                font-size: 13px;
+              }
+              .left{
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+          }
+          .right{
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            margin-top: -41px;
+          }
+          .line{
+            background: linear-gradient(90deg, rgba(216, 216, 216, 0.3), transparent);
+            height: 1px;
+            margin-top: 7px;
+            margin-bottom: 8px;
+            width: 50%;
+          }
+            }
+          }
+        }
+
+        .dropdown2{
+          position: absolute;
+          display: none;
+          background: linear-gradient(90deg, rgba(33, 162, 255, 0.1) 1.89%, rgba(50, 50, 51, 0) 50%), linear-gradient(180deg, #575860 11.6%, #3A4852 54.73%, #2C2D34 100%);
+          font-family: Arial, Helvetica, sans-serif;
+          text-shadow: 0px 2px 3px rgba(0, 0, 0, 0.3);
+          width: 300px;
+          height: 260px;
+          transition: 2s;
+          top: 30px;
+          left: 110px;
+        }
+
+        .sm3{
+          &:nth-child(3){
+            height: 35px;
+            margin-bottom: -10px;
+          }
+          &:hover{
+            .dropdown3{
+              display: flex;
+              font-size: 13px;
+              font-weight: 600;
+              justify-content: center;
+              
+              .left{
+                display: flex;
+                flex-direction: column;
+                margin-top: 10px;
+                gap: 5px;
+                width: 20%;
+                .line1{
+                background: linear-gradient(90deg, rgba(216, 216, 216, 0.3), transparent);
+                height: 1px;
+                margin-top: 3px;
+                margin-bottom: 8px;
+                width: 30%;
+              }
+              }
+              
+              .middle{
+                display: flex;
+                width: 50%;
+                height: 80%;
+                justify-content: center;
+                .midleft{
+                  display: flex;
+                  flex-direction: column;
+                  width: 50%;
+                  margin-top: 10px;
+                  justify-content: space-around;
+                  .up{
+                    display: flex;
+                    flex-direction: column;
+                    gap: 5px;
+                    width: 100%;
+                  }
+                  .down{
+                    display: flex;
+                    flex-direction: column;
+                    width: 100%;
+                    gap: 5px;
+                  }
+                }
+                .midmid{
+                  display: flex;
+                  flex-direction: column;
+                  width: 50%;
+                  height: 80%;
+                  margin-top: 30px;
+                  align-items: center;
+                  justify-content: space-around;
+                  .up{
+                    display: flex;
+                    flex-direction: column;
+                    width: 100%;
+                    height: 90%;
+                    gap: 5px;
+                  }
+                  .down{
+                    display: flex;
+                    flex-direction: column;
+                    width: 100%;
+                    height: 100%;
+                    gap: 5px;
+                  }
+                }
+                .midright{
+                  display: flex;
+                  flex-direction: column;
+                  width: 50%;
+                  height: 90%;
+                  margin-top: 30px;
+                  justify-content: space-around;
+                  .up{
+                    display: flex;
+                    flex-direction: column;
+                    width: 100%;
+                    gap: 5px;
+                  }
+                  .down{
+                    display: flex;
+                    flex-direction: column;
+                    width: 100%;
+                    gap: 5px;
+                  }
+                }
+              }
+              .right{
+                display: flex;
+                flex-direction: column;
+                gap: 5px;
+                width: 20%;
+                justify-content: space-around;
+                height: 80%;
+                .up{
+                  display: flex;
+                  flex-direction: column;
+                  width: 100%;
+                  gap: 5px;
+                }
+                .down{
+                  display: flex;
+                  flex-direction: column;
+                  width: 100%;
+                  gap: 5px;
+                }
+               
+              }
+              .horprnt{
+                height: 100%;
+                width: 30px;
+                .horizontalline{
+                width: 1px;
+                height: 90%;
+                background: linear-gradient(90deg, rgba(22, 21, 1, 0.3), transparent);
+              }
+              }
+               
+              span{
+                color: #2EBFFF;
+                text-shadow: 0px 2px 3px rgba(0, 0, 0, 0.3);
+                font-weight: 800;
+                font-size: 13px;
+              }
+              a{
+                width: 100%;
+              }
+              
+            }
+          }
+        }
+
+          .sm4, .sm5, .sm6{
+            height: 35px;
+            margin-bottom: -10px;
+          }
+        .dropdown3{
+          position: absolute;
+          display: none;
+          background: linear-gradient(90deg, rgba(33, 162, 255, 0.1) 1.89%, rgba(50, 50, 51, 0) 50%), linear-gradient(180deg, #575860 11.6%, #3A4852 54.73%, #2C2D34 100%);
+          font-family: Arial, Helvetica, sans-serif;
+          text-shadow: 0px 2px 3px rgba(0, 0, 0, 0.3);
+          width: 960px;
+          height: 60vh;
+          transition: 2s;
+          top: 29px;
+          left: 1px;
+        }
+        a{
+          color: #dcdedf;
+          width: 90px;
+        }
+        
+      }
+    }
+    .mainsearch{
+      display: flex;
+      align-items: center;
+      justify-content: end;
+      border: 1px solid rgba(0, 0, 0, 0.3);
+      height: 27px;
+      box-shadow: 1px 1px 0px rgba(255, 255, 255, 0.2);
+      color: #fff;
+      padding: 0px 6px;
+      outline: none;
+      border-radius: 3px;
+      background-color: #316282;
+      
+      input{
+       background: transparent;
+       border: none;
+       outline: none;
+       color: white;
+      }
+      ::placeholder{
+        color: #0e1c25;
+        text-shadow: 1px 1px 0px rgba(255, 255, 255, 0.1);
+        font-style: italic;
+        font-size: 14px;
+      }
+    }
+      
+    
+  }
+   .mainsearch button{
+      padding-left: 5px;
+      border: 0;
+      background: none;
+      width: 25px;
+      height: 25px;
+      cursor: pointer;
+    }
+       
+}
+
+
+@media screen and (max-width:1000px) {
+  .main1{
+    max-width: 100%;
+    .video{
+      
+    }
+  }
+  .storemenu{
+    display: none !important;
+  }
+}
+
+.main2{
+  display: flex;
+  background-color: #1b2839;
+  max-width: 100%;
+  gap: 60px;
+  overflow: hidden;
+  justify-content: center;
+ 
+  .main2box{
+    display: flex;
+    min-width: 1325px;
+    overflow: hidden;
+    height: 800px;
+    gap: 20px;
+    align-items: center;
+    
+    .main2pic{
+  display: flex;
+  background-image: url(/imgs/cluster_bg.png);
+  height: 453px;
+  width: 940px;
+  position: absolute;
+  z-index: -2;
+  }
+  .first{
+    position: relative;
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 60px;
+    margin-top: -90px;
+    z-index: 0;
+    .firsthdr{
+      color: white;
+      font-size: 18px;
+      height: 1px;
+      width: 100%;
+    }
+    
+    .carousel-inner{
+      display: flex;
+      width: 940px;
+      height: 360px;
+      overflow: hidden;
+      box-shadow: 0 0 7px 0px #000;
+      overflow: hidden;
+      .carousel1{
+        display: flex;
+        width: 616px;
+        box-shadow: 0 0 10px 5px #000;
+      }
+      
+    }
+    .right{
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+       width: 314px;
+        height: 380px;
+        gap: 10px;
+        .rightpic{
+          background-image: url(/imgs/background_maincap_2.jpg);
+          width: 330px;
+          height: 100%;
+          position: absolute;
+          background-repeat: no-repeat;
+          background-position: center;
+          background-size: cover;
+          z-index: -1 ;
+        }
+        .info{
+          display: flex;
+          flex-direction: column;
+          width: 90%;
+          height: 20%;
+          gap: 55px;
+          .reason{
+            .maindefault{
+              color: white;
+              font-size: 20px;
+
+            }
+            .additional{
+              display: flex;
+              justify-content: center;
+              background-color: rgba(255, 255, 255, 0.2);
+              color: white;
+              width: 60px;
+              line-height: 19px;
+              padding: 0 7px;
+              box-shadow: none;
+              margin-right: 2px;
+              border-radius: 2px;
+              cursor: pointer;
+              margin-bottom: 3px;
+              max-width: 200px;
+              white-space: nowrap;
+              overflow: hidden;
+              text-overflow: ellipsis;
+              font-size: 11px;
+            }
+          }
+        }
+        .down{
+            display: flex;
+            width: 100%;
+            justify-content: space-between;
+            height: 55px;
+            .discountblock{
+            font-size: 11px;
+            color: white;
+            padding: 0px 15px;
+          }
+          .platform{
+            background-image: url(/imgs/icon_platform_win.png);
+            background-position: center;
+            background-size: cover;
+            width: 20px;
+            height: 20px;
+          }
+
+          }
+        .righthdr{
+          display: flex;
+          width: 90%;
+          color: white;
+          font-size: 25px;
+          height: 80px;
+          align-items: center;
+        }
+      .screenshots{
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+        width: 334px;
+        height: 50%;
+        z-index: -1;
+        .scrn1{
+          background-image: url(/imgs/rdr2\ arthur.jpg);
+          width: 45%;
+          height: 45%;
+          background-position: center;
+          background-size: cover;
+        }
+        .scrn2{
+          background-image: url(/imgs/rdr2\ field.jpg);
+          width: 45%;
+          height: 45%;
+          background-position: center;
+          background-size: cover;
+        }
+        .scrn3{
+          background-image: url(/imgs/rdr2\ mountain.jpg);
+          width: 45%;
+          height: 45%;
+          background-position: center;
+          background-size: cover;
+        }
+        .scrn4{
+          background-image: url(/imgs/rdr2\ SWAMP.jpg);
+          width: 45%;
+          height: 45%;
+          background-position: center;
+          background-size: cover;
+        }
+        .scrn5{
+          background-image: url(/imgs/terraria1.jpg);
+          width: 45%;
+          height: 45%;
+          background-position: center;
+          background-size: cover;
+        }
+        .scrn6{
+          background-image: url(/imgs/terraria2.jpg);
+          width: 45%;
+          height: 45%;
+          background-position: center;
+          background-size: cover;
+        }
+        .scrn7{
+          background-image: url(/imgs/terraria3.jpg);
+          width: 45%;
+          height: 45%;
+          background-position: center;
+          background-size: cover;
+        }
+        .scrn8{
+          background-image: url(/imgs/terraria4.jpg);
+          width: 45%;
+          height: 45%;
+          background-position: center;
+          background-size: cover;
+        }
+        .scrn9{
+          background-image: url(/imgs/rust1.jpg);
+          width: 45%;
+          height: 45%;
+          background-position: center;
+          background-size: cover;
+        }
+        .scrn10{
+          background-image: url(/imgs/rust2.jpg);
+          width: 45%;
+          height: 45%;
+          background-position: center;
+          background-size: cover;
+        }
+        .scrn11{
+          background-image: url(/imgs/rust3.jpg);
+          width: 45%;
+          height: 45%;
+          background-position: center;
+          background-size: cover;
+        }
+        .scrn12{
+          background-image: url(/imgs/rust4.jpg);
+          width: 45%;
+          height: 45%;
+          background-position: center;
+          background-size: cover;
+        }
+      }
+    }
+    .takeundcont{
+      width: 100%;
+       .takeunder{
+      background-image: url(/imgs/takeunder_desktop_english.jpg);
+      width: 100%;
+      height: 150px;
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: 100%;
+    }
+    }
+   
+  }
+  .asidediv{
+    display: flex;
+    height: 735px;
+    aside{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    height: 735px;
+    .box{
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+      height: 400px;
+      z-index: 10000;
+      color: #a4b3c4;
+      font-size: 12px;
+      a{
+        color: #7A8B9D;
+      }
+      .boxhdr1{
+        width: 100%;
+        font-size: 15px;
+        color: #88bde9;
+      }
+      .boxhdr2{
+        width: 100%;
+        color: #a4b3c4;
+        font-size: 13px;
+      }
+      .boxhdr3{
+        width: 100%;
+        font-size: 15px;
+        color: #536f86;
+      }
+      .boxhdr4{
+        width: 100%;
+        font-size: 15px;
+        color: #536f86;
+      }
+      .boxhdr5{
+        width: 100%;
+        font-size: 15px;
+        color: #536f86;
+      }
+      .boxhdr6{
+        width: 100%;
+        font-size: 15px;
+        color: #536f86;
+        
+      }
+      .boxpic{
+        display: flex;
+        background-image: url(/imgs/steamcards_promo_03.png);
+        width: 178px;
+        height: 65px;
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+
+      }
+    }
+   }
+  }
+
+  }
+  
+  @media screen and (max-width:1350px) {
+    .asidediv{
+      display: none !important;
+    }
+    .main2box{
+      justify-content: center !important;
+      z-index: 100 !important;
+    
+    }
+
+    
+  }
+
+  @media screen and (max-width:970px) {
+    .right{
+      width: 300px !important;
+    }
+    .first{
+      height: 100% !important;
+      
+    }
+    .carousel-inner{
+      width: 930px !important;
+    }
+    
+   
+  }
+
+   @media screen and (max-width:950px) {
+    .right{
+      width: 290px !important;
+    }
+    .first{
+      height: 100% !important;
+      .takeunder{
+        height: 130px !important;
+      }
+    }
+    .carousel-inner{
+      width: 900px !important;
+    }
+    
+    
+  }
+
+
+
+  @media screen and (max-width:920px) {
+    .right{
+      width: 260px !important;
+    }
+    .first{
+      height: 100% !important;
+    }
+    .carousel-inner{
+      width: 860px !important;
+    }
+    
+   
+  }
+
+  @media screen and (max-width:870px) {
+    .right{
+      width: 230px !important;
+    }
+    .first{
+      height: 100% !important;
+    }
+    .carousel-inner{
+      width: 830px !important;
+    }
+    .main2box{
+      height: 700px !important;
+    }
+   
+  }
+
+  @media screen and (max-width:840px) {
+    .right{
+      width: 200px !important;
+    }
+    .first{
+      height: 100% !important;
+    }
+    .carousel-inner{
+      width: 800px !important;
+    }
+    .main2box{
+      height: 600px !important;
+    }
+   
+  }
+
+   @media screen and (max-width:800px) {
+    .right{
+      width: 170px !important;
+    }
+    .first{
+      height: 100% !important;
+    }
+    .carousel-inner{
+      width: 760px !important;
+    }
+    
+   
+  }
+
+   @media screen and (max-width:770px) {
+    .right{
+      width: 140px !important;
+    }
+    .first{
+      height: 100% !important;
+      .takeunder{
+        height: 120px !important;
+      }
+    }
+    .carousel-inner{
+      width: 720px !important;
+    }
+    
+   
+  }
+
+   @media screen and (max-width:730px) {
+    .right{
+      width: 110px !important;
+    }
+    .first{
+      height: 100% !important;
+    }
+    .carousel-inner{
+      width: 690px !important;
+    }
+    
+   
+  }
+
+  @media screen and (max-width:700px) {
+    .right{
+      width: 100px !important;
+    }
+    .first{
+      height: 100% !important;
+    }
+    .carousel-inner{
+      width: 630px !important;
+    }
+    
+   
+  }
+
+  @media screen and (max-width:700px) {
+    .right{
+      display: none !important;
+    }
+    .first{
+      height: 100% !important;
+    }
+    .carousel-inner{
+      width: 600px !important;
+    }
+    
+   
+  }
+
+   @media screen and (max-width:610px) {
+    .right{
+      display: none !important;
+    }
+    .first{
+      height: 100% !important;
+      .takeunder{
+        height: 100px !important;
+      }
+    
+    .carousel-inner{
+      width: 580px !important;
+    }
+    }
+   
+  }
+
+   @media screen and (max-width:585px) {
+    .right{
+      display: none !important;
+    }
+    .first{
+      height: 100% !important;
+    
+    .carousel-inner{
+      width: 560px !important;
+    }
+    }
+   
+    .main2box{
+      height: 600px !important;
+    }
+
+  }
+
+  @media screen and (max-width:566px) {
+    .right{
+      display: none !important;
+    }
+    .first{
+      height: 100% !important;
+    
+    .carousel-inner{
+      width: 520px !important;
+    }
+    }
+   
+  }
+
+  @media screen and (max-width:526px) {
+    .right{
+      display: none !important;
+    }
+    .first{
+      height: 100% !important;
+      .takeunder{
+        height: 80px !important;
+      }
+    
+    .carousel-inner{
+      width: 480px !important;
+    }
+    }
+   .main2box{
+      height: 550px !important;
+    }
+  }
+
+  
+  @media screen and (max-width:486px) {
+    .right{
+      display: none !important;
+    }
+    .first{
+      height: 100% !important;
+    
+    .carousel-inner{
+      width: 450px !important;
+    }
+    }
+   
+  }
+
+   @media screen and (max-width:452px) {
+    .right{
+      display: none !important;
+    }
+    .first{
+      height: 100% !important;
+      .takeunder{
+        height: 60px !important;
+      }
+    .carousel-inner{
+      width: 420px !important;
+    }
+    }
+   .main2box{
+      height: 400px !important;
+    }
+  }
+
+   @media screen and (max-width:422px) {
+    .right{
+      display: none !important;
+    }
+    .first{
+      height: 100% !important;
+    
+    .carousel-inner{
+      width: 390px !important;
+    }
+    }
+   
+  }
+
+   @media screen and (max-width:400px) {
+    .right{
+      display: none !important;
+    }
+    .first{
+      height: 100% !important;
+    .takeunder{
+        height: 40px !important;
+      }
+    .carousel-inner{
+      width: 360px !important;
+    }
+    }
+   
+  }
+
+  }
+   
+
+  @media screen and (max-width:950px) {
+    .main3{
+  display: flex;
+  background-color: #1b2839;
+  justify-content: center;
+  width: 100%;
+  overflow: hidden;
+.second{
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 100%;
+      height: 50%;
+      overflow: hidden;
+      .secondmainhdr{
+        display: flex;
+        width: 620px !important;
+        justify-content: space-between;
+         .secondhdr{
+          color: rgb(255, 255, 255);
+        }
+        .more{
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          border-radius: 2px;
+          border: 1px solid gray;
+          color: rgb(255, 255, 255);
+          width: 130px;
+          cursor: pointer;
+        }
+        .more:hover{
+         border: 1px solid white;
+        }
+      }
+      .card-body1{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 306px;
+        height: 130px;
+        background-image: url(/imgs/background_spotlight.jpg);
+        box-shadow: 0 0 5px #000000;
+        .cardbox1{
+          display: flex;
+          flex-direction: column;
+          width: 90%;
+          height: 90%;
+          p{
+          width: 120px;
+          font-size: 14px;
+          height: 10px;
+          color: rgb(255, 255, 255);
+        }
+        span{
+          font-size: 12px;
+          color: rgb(172, 219, 245);
+          height: 25px;
+        }
+        .card-text{
+          color: white;
+        }
+        .discount1{
+          width: 145px;
+          height: 34px;
+          background: #4c6b22;
+          color: #BEEE11;
+          line-height: 34px;
+          padding-right: 5px;
+          padding-left: 5px;
+          font-size: 26px;
+          font-weight: 500;
+        }
+        }
+        .cardbox2{
+          display: flex;
+          flex-direction: column;
+          width: 90%;
+          height: 90%;
+          .discount2{
+              display: flex;
+                width: 160px;
+                height: 34px;
+                background: #4c6b22;
+                color: #BEEE11;
+                .dsleft{
+                  display: flex;
+                  width: 50%;
+                  font-size: 26px;
+                  font-weight: 500;
+                  line-height: 34px;
+                  padding-left: 5px;
+                  padding-right: 5px;
+                }
+                .dsright{
+                  padding-left: 5px;
+                  padding-right: 5px;
+                  display: flex;
+                  flex-direction: column;
+                  align-items: flex-end;
+                  width: 70%;
+                  background-color: rgb(52, 70, 84);
+                  color: rgb(172, 219, 245);
+                  .dsup{
+                    font-size: 11px;
+                    line-height: 16px;
+                  }
+                  .dsdown{
+                    font-size: 15px;
+                    line-height: 16px;
+                  }
+                }
+              }
+              p{
+              width: 120px;
+              font-size: 14px;
+              height: 10px;
+              color: rgb(255, 255, 255);
+              }
+              span{
+                font-size: 12px;
+                color: rgb(172, 219, 245);
+                height: 25px;
+              }
+        }
+      }
+            .card-body2{
+              display: flex;
+              width: 306px;
+              height: 45px;
+              box-shadow: 0 0 5px #000000;
+              
+              align-items: center;
+              gap: 50px;
+              p{
+                width: 140px;
+              }
+              .cardbox3{
+                display: flex;
+                width: 90%;
+                height: 90%;
+                align-items: center;
+                .discount2{
+                display: flex;
+                width: 160px;
+                height: 34px;
+                background: #4c6b22;
+                color: #BEEE11;
+                .dsleft{
+                  display: flex;
+                  width: 50%;
+                  font-size: 26px;
+                  font-weight: 500;
+                  line-height: 34px;
+                  padding-left: 5px;
+                  padding-right: 5px;
+                }
+                .dsright{
+                  padding-left: 5px;
+                  padding-right: 5px;
+                  display: flex;
+                  flex-direction: column;
+                  align-items: flex-end;
+                  width: 70%;
+                  background-color: rgb(52, 70, 84);
+                  color: rgb(172, 219, 245);
+                  .dsup{
+                    font-size: 11px;
+                    line-height: 16px;
+                  }
+                  .dsdown{
+                    font-size: 15px;
+                    line-height: 16px;
+                  }
+                }
+              }
+              
+              }
+              
+        .card-text{
+          color: white;
+          font-size: 14px;
+          padding-left: 7px;
+          padding-top: 7px;
+          padding-bottom: 4px;
+          padding-right: 7px;
+          
+        }
+      }
+       
+        .carousel-inner{
+          display: flex;
+          flex-wrap: wrap;
+          justify-content: center;
+          gap: 10px;
+          width: 945px;
+          height: 403px;
+          margin-top: 5px;
+          .secondright{
+            margin-top: -10px;
+            display: block;
+            margin-right: 0;
+            flex: 0 0 calc(50%/0) !important;
+            .card3{
+              height: 50%;
+              width: 306px;
+              margin: 11px 0px;
+              background-image: linear-gradient(rgb(255, 255, 255) 5%, rgb(171, 218, 244) 95%);
+            }
+            .card4{
+              height: 50%;
+              width: 306px;
+              background-image: linear-gradient(rgb(255, 255, 255) 5%, rgb(171, 218, 244) 95%);
+            }
+          }
+          .carousel-item{
+          display: block;
+          margin-right: 0;
+          flex: 0 0 calc(50%/4);
+            .card1{
+              box-shadow: 0 0 5px #000000;
+              height: 303px;
+              width: 306px;
+            }
+            .card2{
+              box-shadow: 0 0 5px #000000;
+              height: 303px;
+              width: 306px;
+            }
+            .card3{
+
+            }
+            .card4{
+
+            }
+        }
+        }
+        
+    }
+
+}
+
+  @media screen and (max-width:640px) {
+       .main3{
+  display: flex;
+  background-color: #1b2839;
+  justify-content: center;
+  width: 100%;
+  overflow: hidden;
+.second{
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 100% ;
+      height: 50%;
+      overflow: hidden;
+      .secondmainhdr{
+        display: flex;
+        width: 300px !important;
+        justify-content: space-between;
+         .secondhdr{
+          color: rgb(255, 255, 255);
+        }
+        .more{
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          border-radius: 2px;
+          border: 1px solid gray;
+          color: rgb(255, 255, 255);
+          width: 130px;
+          cursor: pointer;
+        }
+        .more:hover{
+         border: 1px solid white;
+        }
+      }
+      .card-body1{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 306px;
+        height: 130px;
+        background-image: url(/imgs/background_spotlight.jpg);
+        box-shadow: 0 0 5px #000000;
+        .cardbox1{
+          display: flex;
+          flex-direction: column;
+          width: 90%;
+          height: 90%;
+          p{
+          width: 120px;
+          font-size: 14px;
+          height: 10px;
+          color: rgb(255, 255, 255);
+        }
+        span{
+          font-size: 12px;
+          color: rgb(172, 219, 245);
+          height: 25px;
+        }
+        .card-text{
+          color: white;
+        }
+        .discount1{
+          width: 145px;
+          height: 34px;
+          background: #4c6b22;
+          color: #BEEE11;
+          line-height: 34px;
+          padding-right: 5px;
+          padding-left: 5px;
+          font-size: 26px;
+          font-weight: 500;
+        }
+        }
+        .cardbox2{
+          display: flex;
+          flex-direction: column;
+          width: 90%;
+          height: 90%;
+          .discount2{
+              display: flex;
+                width: 160px;
+                height: 34px;
+                background: #4c6b22;
+                color: #BEEE11;
+                .dsleft{
+                  display: flex;
+                  width: 50%;
+                  font-size: 26px;
+                  font-weight: 500;
+                  line-height: 34px;
+                  padding-left: 5px;
+                  padding-right: 5px;
+                }
+                .dsright{
+                  padding-left: 5px;
+                  padding-right: 5px;
+                  display: flex;
+                  flex-direction: column;
+                  align-items: flex-end;
+                  width: 70%;
+                  background-color: rgb(52, 70, 84);
+                  color: rgb(172, 219, 245);
+                  .dsup{
+                    font-size: 11px;
+                    line-height: 16px;
+                  }
+                  .dsdown{
+                    font-size: 15px;
+                    line-height: 16px;
+                  }
+                }
+              }
+              p{
+              width: 120px;
+              font-size: 14px;
+              height: 10px;
+              color: rgb(255, 255, 255);
+              }
+              span{
+                font-size: 12px;
+                color: rgb(172, 219, 245);
+                height: 25px;
+              }
+        }
+      }
+            .card-body2{
+              display: flex;
+              width: 306px;
+              height: 45px;
+              box-shadow: 0 0 5px #000000;
+              
+              align-items: center;
+              gap: 50px;
+              p{
+                width: 140px;
+              }
+              .cardbox3{
+                display: flex;
+                width: 90%;
+                height: 90%;
+                align-items: center;
+                .discount2{
+                display: flex;
+                width: 160px;
+                height: 34px;
+                background: #4c6b22;
+                color: #BEEE11;
+                .dsleft{
+                  display: flex;
+                  width: 50%;
+                  font-size: 26px;
+                  font-weight: 500;
+                  line-height: 34px;
+                  padding-left: 5px;
+                  padding-right: 5px;
+                }
+                .dsright{
+                  padding-left: 5px;
+                  padding-right: 5px;
+                  display: flex;
+                  flex-direction: column;
+                  align-items: flex-end;
+                  width: 70%;
+                  background-color: rgb(52, 70, 84);
+                  color: rgb(172, 219, 245);
+                  .dsup{
+                    font-size: 11px;
+                    line-height: 16px;
+                  }
+                  .dsdown{
+                    font-size: 15px;
+                    line-height: 16px;
+                  }
+                }
+              }
+              
+              }
+              
+        .card-text{
+          color: white;
+          font-size: 14px;
+          padding-left: 7px;
+          padding-top: 7px;
+          padding-bottom: 4px;
+          padding-right: 7px;
+          
+        }
+      }
+       
+        .carousel-inner{
+          display: flex;
+          flex-wrap: wrap;
+          justify-content: center;
+          gap: 10px;
+          width: 945px;
+          height: 403px;
+          margin-top: 5px;
+          .secondright{
+            margin-top: -10px;
+            display: block;
+            margin-right: 0;
+            flex: 0 0 calc(50%/0) !important;
+            .card3{
+              height: 50%;
+              width: 306px;
+              margin: 11px 0px;
+              background-image: linear-gradient(rgb(255, 255, 255) 5%, rgb(171, 218, 244) 95%);
+            }
+            .card4{
+              height: 50%;
+              width: 306px;
+              background-image: linear-gradient(rgb(255, 255, 255) 5%, rgb(171, 218, 244) 95%);
+            }
+          }
+          .carousel-item{
+          display: block;
+          margin-right: 0;
+          flex: 0 0 calc(50%/4);
+            .card1{
+              box-shadow: 0 0 5px #000000;
+              height: 303px;
+              width: 306px;
+            }
+            .card2{
+              box-shadow: 0 0 5px #000000;
+              height: 303px;
+              width: 306px;
+            }
+            .card3{
+
+            }
+            .card4{
+
+            }
+        }
+        }
+        
+    }
+
+}
+  }
+
+
+  }
+
+  @media screen and (max-width:635px) {
+    .main3{
+  display: flex;
+  background-color: #1b2839;
+  justify-content: center;
+  width: 100%;
+  overflow: hidden;
+.second{
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 100%;
+      height: 50%;
+      overflow: hidden;
+      .secondmainhdr{
+        display: flex;
+        width: 930px;
+        justify-content: space-between;
+         .secondhdr{
+          color: rgb(255, 255, 255);
+        }
+        .more{
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          border-radius: 2px;
+          border: 1px solid gray;
+          color: rgb(255, 255, 255);
+          width: 130px;
+          cursor: pointer;
+        }
+        .more:hover{
+         border: 1px solid white;
+        }
+      }
+      .card-body1{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 306px;
+        height: 130px;
+        background-image: url(/imgs/background_spotlight.jpg);
+        box-shadow: 0 0 5px #000000;
+        .cardbox1{
+          display: flex;
+          flex-direction: column;
+          width: 90%;
+          height: 90%;
+          p{
+          width: 120px;
+          font-size: 14px;
+          height: 10px;
+          color: rgb(255, 255, 255);
+        }
+        span{
+          font-size: 12px;
+          color: rgb(172, 219, 245);
+          height: 25px;
+        }
+        .card-text{
+          color: white;
+        }
+        .discount1{
+          width: 145px;
+          height: 34px;
+          background: #4c6b22;
+          color: #BEEE11;
+          line-height: 34px;
+          padding-right: 5px;
+          padding-left: 5px;
+          font-size: 26px;
+          font-weight: 500;
+        }
+        }
+        .cardbox2{
+          display: flex;
+          flex-direction: column;
+          width: 90%;
+          height: 90%;
+          .discount2{
+              display: flex;
+                width: 160px;
+                height: 34px;
+                background: #4c6b22;
+                color: #BEEE11;
+                .dsleft{
+                  display: flex;
+                  width: 50%;
+                  font-size: 26px;
+                  font-weight: 500;
+                  line-height: 34px;
+                  padding-left: 5px;
+                  padding-right: 5px;
+                }
+                .dsright{
+                  padding-left: 5px;
+                  padding-right: 5px;
+                  display: flex;
+                  flex-direction: column;
+                  align-items: flex-end;
+                  width: 70%;
+                  background-color: rgb(52, 70, 84);
+                  color: rgb(172, 219, 245);
+                  .dsup{
+                    font-size: 11px;
+                    line-height: 16px;
+                  }
+                  .dsdown{
+                    font-size: 15px;
+                    line-height: 16px;
+                  }
+                }
+              }
+              p{
+              width: 120px;
+              font-size: 14px;
+              height: 10px;
+              color: rgb(255, 255, 255);
+              }
+              span{
+                font-size: 12px;
+                color: rgb(172, 219, 245);
+                height: 25px;
+              }
+        }
+      }
+            .card-body2{
+              display: flex;
+              width: 306px;
+              height: 45px;
+              box-shadow: 0 0 5px #000000;
+              
+              align-items: center;
+              gap: 50px;
+              p{
+                width: 140px;
+              }
+              .cardbox3{
+                display: flex;
+                width: 90%;
+                height: 90%;
+                align-items: center;
+                .discount2{
+                display: flex;
+                width: 160px;
+                height: 34px;
+                background: #4c6b22;
+                color: #BEEE11;
+                .dsleft{
+                  display: flex;
+                  width: 50%;
+                  font-size: 26px;
+                  font-weight: 500;
+                  line-height: 34px;
+                  padding-left: 5px;
+                  padding-right: 5px;
+                }
+                .dsright{
+                  padding-left: 5px;
+                  padding-right: 5px;
+                  display: flex;
+                  flex-direction: column;
+                  align-items: flex-end;
+                  width: 70%;
+                  background-color: rgb(52, 70, 84);
+                  color: rgb(172, 219, 245);
+                  .dsup{
+                    font-size: 11px;
+                    line-height: 16px;
+                  }
+                  .dsdown{
+                    font-size: 15px;
+                    line-height: 16px;
+                  }
+                }
+              }
+              
+              }
+              
+        .card-text{
+          color: white;
+          font-size: 14px;
+          padding-left: 7px;
+          padding-top: 7px;
+          padding-bottom: 4px;
+          padding-right: 7px;
+          
+        }
+      }
+       
+        .carousel-inner{
+          display: flex;
+          flex-wrap: wrap;
+          justify-content: center;
+          gap: 10px;
+          width: 945px;
+          height: 403px;
+          margin-top: 5px;
+          .secondright{
+            margin-top: -10px;
+            display: block;
+            margin-right: 0;
+            flex: 0 0 calc(50%/2);
+            .card3{
+              height: 50%;
+              width: 306px;
+              margin: 11px 0px;
+              background-image: linear-gradient(rgb(255, 255, 255) 5%, rgb(171, 218, 244) 95%);
+            }
+            .card4{
+              height: 50%;
+              width: 306px;
+              background-image: linear-gradient(rgb(255, 255, 255) 5%, rgb(171, 218, 244) 95%);
+            }
+          }
+          .carousel-item{
+          display: block;
+          margin-right: 0;
+          flex: 0 0 calc(50%/4);
+            .card1{
+              box-shadow: 0 0 5px #000000;
+              height: 303px;
+              width: 306px;
+              margin-right: -120px !important;
+            }
+            .card2{
+              display: none !important;
+              box-shadow: 0 0 5px #000000;
+              height: 303px;
+              width: 306px;
+            }
+            .card3{
+
+            }
+            .card4{
+
+            }
+        }
+        }
+        
+    }
+
+}
+
+  }
+
+
+.main3{
+  display: flex;
+  background-color: #1b2839;
+  justify-content: center;
+  width: 100%;
+  overflow: hidden;
+.second{
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 100%;
+      height: 50%;
+      overflow: hidden;
+      .secondmainhdr{
+        display: flex;
+        width: 930px;
+        justify-content: space-between;
+         .secondhdr{
+          color: rgb(255, 255, 255);
+        }
+        .more{
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          border-radius: 2px;
+          border: 1px solid gray;
+          color: rgb(255, 255, 255);
+          width: 130px;
+          cursor: pointer;
+        }
+        .more:hover{
+         border: 1px solid white;
+        }
+      }
+      .card-body1{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 306px;
+        height: 130px;
+        background-image: url(/imgs/background_spotlight.jpg);
+        box-shadow: 0 0 5px #000000;
+        .cardbox1{
+          display: flex;
+          flex-direction: column;
+          width: 90%;
+          height: 90%;
+          p{
+          width: 120px;
+          font-size: 14px;
+          height: 10px;
+          color: rgb(255, 255, 255);
+        }
+        span{
+          font-size: 12px;
+          color: rgb(172, 219, 245);
+          height: 25px;
+        }
+        .card-text{
+          color: white;
+        }
+        .discount1{
+          width: 145px;
+          height: 34px;
+          background: #4c6b22;
+          color: #BEEE11;
+          line-height: 34px;
+          padding-right: 5px;
+          padding-left: 5px;
+          font-size: 26px;
+          font-weight: 500;
+        }
+        }
+        .cardbox2{
+          display: flex;
+          flex-direction: column;
+          width: 90%;
+          height: 90%;
+          .discount2{
+              display: flex;
+                width: 160px;
+                height: 34px;
+                background: #4c6b22;
+                color: #BEEE11;
+                .dsleft{
+                  display: flex;
+                  width: 50%;
+                  font-size: 26px;
+                  font-weight: 500;
+                  line-height: 34px;
+                  padding-left: 5px;
+                  padding-right: 5px;
+                }
+                .dsright{
+                  padding-left: 5px;
+                  padding-right: 5px;
+                  display: flex;
+                  flex-direction: column;
+                  align-items: flex-end;
+                  width: 70%;
+                  background-color: rgb(52, 70, 84);
+                  color: rgb(172, 219, 245);
+                  .dsup{
+                    font-size: 11px;
+                    line-height: 16px;
+                  }
+                  .dsdown{
+                    font-size: 15px;
+                    line-height: 16px;
+                  }
+                }
+              }
+              p{
+              width: 120px;
+              font-size: 14px;
+              height: 10px;
+              color: rgb(255, 255, 255);
+              }
+              span{
+                font-size: 12px;
+                color: rgb(172, 219, 245);
+                height: 25px;
+              }
+        }
+      }
+            .card-body2{
+              display: flex;
+              width: 306px;
+              height: 45px;
+              box-shadow: 0 0 5px #000000;
+              
+              align-items: center;
+              gap: 50px;
+              p{
+                width: 140px;
+              }
+              .cardbox3{
+                display: flex;
+                width: 90%;
+                height: 90%;
+                align-items: center;
+                .discount2{
+                display: flex;
+                width: 160px;
+                height: 34px;
+                background: #4c6b22;
+                color: #BEEE11;
+                .dsleft{
+                  display: flex;
+                  width: 50%;
+                  font-size: 26px;
+                  font-weight: 500;
+                  line-height: 34px;
+                  padding-left: 5px;
+                  padding-right: 5px;
+                }
+                .dsright{
+                  padding-left: 5px;
+                  padding-right: 5px;
+                  display: flex;
+                  flex-direction: column;
+                  align-items: flex-end;
+                  width: 70%;
+                  background-color: rgb(52, 70, 84);
+                  color: rgb(172, 219, 245);
+                  .dsup{
+                    font-size: 11px;
+                    line-height: 16px;
+                  }
+                  .dsdown{
+                    font-size: 15px;
+                    line-height: 16px;
+                  }
+                }
+              }
+              
+              }
+              
+        .card-text{
+          color: white;
+          font-size: 14px;
+          padding-left: 7px;
+          padding-top: 7px;
+          padding-bottom: 4px;
+          padding-right: 7px;
+          
+        }
+      }
+       
+        .carousel-inner{
+          display: flex;
+          flex-wrap: wrap;
+          justify-content: center;
+          gap: 10px;
+          width: 945px;
+          height: 403px;
+          margin-top: 5px;
+          .secondright{
+            margin-top: -10px;
+            display: block;
+            margin-right: 0;
+            flex: 0 0 calc(50%/2);
+            .card3{
+              height: 50%;
+              width: 306px;
+              margin: 11px 0px;
+              background-image: linear-gradient(rgb(255, 255, 255) 5%, rgb(171, 218, 244) 95%);
+            }
+            .card4{
+              height: 50%;
+              width: 306px;
+              background-image: linear-gradient(rgb(255, 255, 255) 5%, rgb(171, 218, 244) 95%);
+            }
+          }
+          .carousel-item{
+          display: block;
+          margin-right: 0;
+          flex: 0 0 calc(50%/4);
+            .card1{
+              box-shadow: 0 0 5px #000000;
+              height: 303px;
+              width: 306px;
+            }
+            .card2{
+              box-shadow: 0 0 5px #000000;
+              height: 303px;
+              width: 306px;
+            }
+            .card3{
+
+            }
+            .card4{
+
+            }
+        }
+        }
+        
+    }
+
+}
+
+.main4{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #1b2839;
+  width: 100%;
+  overflow: hidden;
+  
+  .conteiner4{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+    height: 500px;
+    h2{
+      color: rgb(255, 255, 255);
+      font-size: 14px;
+      font-weight: 400;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+    .cont4box{
+      display: flex;
+      flex-direction: column;
+      width: 940px;
+      height: 251px;
+      .carousel-item{
+        width: 235px !important;
+      }
+      .carousel-in4{
+        display: flex;
+        gap: 5px;
+        .carousel-item{
+          display: block;
+          width: 225px !important;
+          margin-right: 0;
+          flex: 0 0 calc(100%/4);
+        }
+        .card{
+          position: relative;
+          width: 225px;
+          height: 219px;
+          border-bottom-left-radius: 10px;
+          border-bottom-right-radius: 10px;
+          border-top-left-radius: 10px;
+          border-top-right-radius: 10px;
+          margin-bottom: 16px;
+          margin-left: 0px;
+          margin-right: 8px;
+          margin-top: 16px;
+          box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.6);
+          border-color: #1b2839;
+          overflow: hidden;
+          .card-img-top{
+            background-color: #1b2839;
+            
+          }
+          .cardcover{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: absolute;
+            width: 225px;
+            height: 219px;
+            background-image: radial-gradient(115% 120% at 0% 0%, rgba(0, 0, 0, 0), rgb(40, 128, 166));
+            border-bottom-left-radius: 10px;
+            border-bottom-right-radius: 10px;
+            border-top-left-radius: 10px;
+            border-top-right-radius: 10px;
+            transition: 0.3s ease-in-out;
+            cursor: pointer;
+            .label1{
+              display: flex;
+              justify-content: center;
+              align-items: center;
+              line-height: 19px;
+              letter-spacing: 1.104px;
+              font-weight: 700;
+              font-family: "Motiva Sans", sans-serif;
+              background-color: rgb(255, 255, 255);
+              color: rgb(40, 129, 167);
+              border-bottom-left-radius: 4px;
+              border-bottom-right-radius: 4px;
+              border-top-left-radius: 4px;
+              border-top-right-radius: 4px;
+              width: 140px;
+              height: 31px;
+              font-size: 16px;
+            }
+            .label2{
+              display: flex;
+              justify-content: center;
+              align-items: center;
+              line-height: 19px;
+              letter-spacing: 1.104px;
+              font-weight: 700;
+              font-family: "Motiva Sans", sans-serif;
+              background-color: rgb(255, 255, 255);
+              color: rgb(40, 129, 167);
+              border-bottom-left-radius: 4px;
+              border-bottom-right-radius: 4px;
+              border-top-left-radius: 4px;
+              border-top-right-radius: 4px;
+              width: 80px;
+              height: 31px;
+              font-size: 16px;
+            }
+            .label3{
+              display: flex;
+              justify-content: center;
+              align-items: center;
+              line-height: 19px;
+              letter-spacing: 1.104px;
+              font-weight: 700;
+              font-family: "Motiva Sans", sans-serif;
+              background-color: rgb(255, 255, 255);
+              color: rgb(40, 129, 167);
+              border-bottom-left-radius: 4px;
+              border-bottom-right-radius: 4px;
+              border-top-left-radius: 4px;
+              border-top-right-radius: 4px;
+              width: 130px;
+              height: 31px;
+              font-size: 16px;
+            }
+            .label4{
+              display: flex;
+              justify-content: center;
+              align-items: center;
+              line-height: 19px;
+              letter-spacing: 1.104px;
+              font-weight: 700;
+              font-family: "Motiva Sans", sans-serif;
+              background-color: rgb(255, 255, 255);
+              color: rgb(40, 129, 167);
+              border-bottom-left-radius: 4px;
+              border-bottom-right-radius: 4px;
+              border-top-left-radius: 4px;
+              border-top-right-radius: 4px;
+              width: 100px;
+              height: 31px;
+              font-size: 16px;
+              
+            }
+
+          }
+        }
+      }
+    }
+  }
+  .cardcover:hover{
+    transform: translateY(60px);
+    opacity: 0.7;
+    
+    .cardcover{
+      
+      
+    }
+  }
+}
+
+
+
+.main5{
+  display: flex;
+  width: 100%;
+  background-color: #1b2839;
+  justify-content: center;
+  .mainsignin{
+    display: flex;
+    justify-content: center;
+    width: 95%;
+    align-items: center;
+    .signinbox{
+      display: flex;
+      flex-direction: column;
+      background-color: #16202d;
+      width: 914px;
+      align-items: center;
+      justify-content: center;
+      height: 162px;
+      gap: 15px;
+    }
+    span{
+      color: rgb(143, 152, 160);
+    }
+    a{
+      color: white;
+    }
+    button{
+      width: 83px;
+      height: 36px;
+      background-image: linear-gradient(rgb(164, 208, 7) 5%, rgb(83, 105, 4) 95%);
+      color: rgb(210, 232, 133);
+      font-size: 15px;
+      font-weight: 400;
+      border-radius: 4px;
+      border: 2px solid #172030;
+
+    }
+    
+  }
+}
+
+@media screen and (max-width:950px) {
+  .main4{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #1b2839;
+  width: 100%;
+  overflow: hidden;
+  
+  .conteiner4{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 500px;
+    margin-right: -10px !important;
+    h2{
+      color: rgb(255, 255, 255);
+      font-size: 14px;
+      font-weight: 400;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+    .cont4box{
+      display: flex;
+      flex-direction: column;
+      width: 100% !important;
+      height: 251px;
+      .carousel-in4{
+        display: flex;
+        gap: 5px;
+        .carousel-item{
+          display: block;
+          width: 225px !important;
+          margin-right: 0;
+          flex: 0 0 calc(100%/3) !important;
+        }
+        .card{
+          position: relative;
+          width: 225px;
+          height: 219px;
+          border-bottom-left-radius: 10px;
+          border-bottom-right-radius: 10px;
+          border-top-left-radius: 10px;
+          border-top-right-radius: 10px;
+          margin-bottom: 16px;
+          margin-left: 0px;
+          margin-right: 8px;
+          margin-top: 16px;
+          box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.6);
+          border-color: #1b2839;
+          overflow: hidden;
+          .card-img-top{
+            background-color: #1b2839;
+            
+          }
+          .cardcover{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: absolute;
+            width: 225px;
+            height: 219px;
+            background-image: radial-gradient(115% 120% at 0% 0%, rgba(0, 0, 0, 0), rgb(40, 128, 166));
+            border-bottom-left-radius: 10px;
+            border-bottom-right-radius: 10px;
+            border-top-left-radius: 10px;
+            border-top-right-radius: 10px;
+            transition: 0.3s ease-in-out;
+            cursor: pointer;
+            .label1{
+              display: flex;
+              justify-content: center;
+              align-items: center;
+              line-height: 19px;
+              letter-spacing: 1.104px;
+              font-weight: 700;
+              font-family: "Motiva Sans", sans-serif;
+              background-color: rgb(255, 255, 255);
+              color: rgb(40, 129, 167);
+              border-bottom-left-radius: 4px;
+              border-bottom-right-radius: 4px;
+              border-top-left-radius: 4px;
+              border-top-right-radius: 4px;
+              width: 140px;
+              height: 31px;
+              font-size: 16px;
+            }
+            .label2{
+              display: flex;
+              justify-content: center;
+              align-items: center;
+              line-height: 19px;
+              letter-spacing: 1.104px;
+              font-weight: 700;
+              font-family: "Motiva Sans", sans-serif;
+              background-color: rgb(255, 255, 255);
+              color: rgb(40, 129, 167);
+              border-bottom-left-radius: 4px;
+              border-bottom-right-radius: 4px;
+              border-top-left-radius: 4px;
+              border-top-right-radius: 4px;
+              width: 80px;
+              height: 31px;
+              font-size: 16px;
+            }
+            .label3{
+              display: flex;
+              justify-content: center;
+              align-items: center;
+              line-height: 19px;
+              letter-spacing: 1.104px;
+              font-weight: 700;
+              font-family: "Motiva Sans", sans-serif;
+              background-color: rgb(255, 255, 255);
+              color: rgb(40, 129, 167);
+              border-bottom-left-radius: 4px;
+              border-bottom-right-radius: 4px;
+              border-top-left-radius: 4px;
+              border-top-right-radius: 4px;
+              width: 130px;
+              height: 31px;
+              font-size: 16px;
+            }
+            .label4{
+              display: flex;
+              justify-content: center;
+              align-items: center;
+              line-height: 19px;
+              letter-spacing: 1.104px;
+              font-weight: 700;
+              font-family: "Motiva Sans", sans-serif;
+              background-color: rgb(255, 255, 255);
+              color: rgb(40, 129, 167);
+              border-bottom-left-radius: 4px;
+              border-bottom-right-radius: 4px;
+              border-top-left-radius: 4px;
+              border-top-right-radius: 4px;
+              width: 100px;
+              height: 31px;
+              font-size: 16px;
+              
+            }
+
+          }
+        }
+      }
+    }
+  }
+  .cardcover:hover{
+    transform: translateY(60px);
+    opacity: 0.7;
+    
+    .cardcover{
+      
+      
+    }
+  }
+}
+}
+
+@media screen and (max-width:690px) {
+  .main4{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #1b2839;
+  width: 100%;
+  overflow: hidden;
+  
+  .conteiner4{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+    height: 500px;
+    h2{
+      color: rgb(255, 255, 255);
+      font-size: 14px;
+      font-weight: 400;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+    .cont4box{
+      display: flex;
+      flex-direction: column;
+      width: 940px;
+      height: 251px;
+      .carousel-in4{
+        display: flex;
+        gap: 5px;
+        .carousel-item{
+          display: flex !important;
+          width: 235px !important;
+          margin-right: 0;
+          flex: 0 0 calc(100%/2) !important;
+        }
+        .card{
+          position: relative;
+          width: 225px;
+          height: 219px;
+          border-bottom-left-radius: 10px;
+          border-bottom-right-radius: 10px;
+          border-top-left-radius: 10px;
+          border-top-right-radius: 10px;
+          margin-bottom: 16px;
+          margin-left: 0px;
+          margin-right: 8px;
+          margin-top: 16px;
+          box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.6);
+          border-color: #1b2839;
+          overflow: hidden;
+          .card-img-top{
+            background-color: #1b2839;
+            
+          }
+          .cardcover{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: absolute;
+            width: 225px;
+            height: 219px;
+            background-image: radial-gradient(115% 120% at 0% 0%, rgba(0, 0, 0, 0), rgb(40, 128, 166));
+            border-bottom-left-radius: 10px;
+            border-bottom-right-radius: 10px;
+            border-top-left-radius: 10px;
+            border-top-right-radius: 10px;
+            transition: 0.3s ease-in-out;
+            cursor: pointer;
+            .label1{
+              display: flex;
+              justify-content: center;
+              align-items: center;
+              line-height: 19px;
+              letter-spacing: 1.104px;
+              font-weight: 700;
+              font-family: "Motiva Sans", sans-serif;
+              background-color: rgb(255, 255, 255);
+              color: rgb(40, 129, 167);
+              border-bottom-left-radius: 4px;
+              border-bottom-right-radius: 4px;
+              border-top-left-radius: 4px;
+              border-top-right-radius: 4px;
+              width: 140px;
+              height: 31px;
+              font-size: 16px;
+            }
+            .label2{
+              display: flex;
+              justify-content: center;
+              align-items: center;
+              line-height: 19px;
+              letter-spacing: 1.104px;
+              font-weight: 700;
+              font-family: "Motiva Sans", sans-serif;
+              background-color: rgb(255, 255, 255);
+              color: rgb(40, 129, 167);
+              border-bottom-left-radius: 4px;
+              border-bottom-right-radius: 4px;
+              border-top-left-radius: 4px;
+              border-top-right-radius: 4px;
+              width: 80px;
+              height: 31px;
+              font-size: 16px;
+            }
+            .label3{
+              display: flex;
+              justify-content: center;
+              align-items: center;
+              line-height: 19px;
+              letter-spacing: 1.104px;
+              font-weight: 700;
+              font-family: "Motiva Sans", sans-serif;
+              background-color: rgb(255, 255, 255);
+              color: rgb(40, 129, 167);
+              border-bottom-left-radius: 4px;
+              border-bottom-right-radius: 4px;
+              border-top-left-radius: 4px;
+              border-top-right-radius: 4px;
+              width: 130px;
+              height: 31px;
+              font-size: 16px;
+            }
+            .label4{
+              display: flex;
+              justify-content: center;
+              align-items: center;
+              line-height: 19px;
+              letter-spacing: 1.104px;
+              font-weight: 700;
+              font-family: "Motiva Sans", sans-serif;
+              background-color: rgb(255, 255, 255);
+              color: rgb(40, 129, 167);
+              border-bottom-left-radius: 4px;
+              border-bottom-right-radius: 4px;
+              border-top-left-radius: 4px;
+              border-top-right-radius: 4px;
+              width: 100px;
+              height: 31px;
+              font-size: 16px;
+              
+            }
+
+          }
+        }
+      }
+    }
+  }
+  .cardcover:hover{
+    transform: translateY(60px);
+    opacity: 0.7;
+    
+    .cardcover{
+      
+      
+    }
+  }
+}
+}
+
+@media screen and (max-width:470px) {
+  .main4{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #1b2839;
+  width: 100%;
+  overflow: hidden;
+  
+  .conteiner4{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 467px !important;
+    height: 500px;
+    h2{
+      color: rgb(255, 255, 255);
+      font-size: 14px;
+      font-weight: 400;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+    .cont4box{
+      display: flex;
+      flex-direction: column;
+      width: 940px;
+      height: 251px;
+      .carousel-control-prev{
+        
+      }
+      .carousel-control-next{
+
+      }
+      .conth2{
+        display: flex !important;
+        justify-content: center !important;
+        width: 400px !important;
+      }
+      .carousel-item{
+        width: 235px !important;
+      }
+      
+      .carousel-in4{
+        display: flex;
+        gap: 5px;
+        .carousel-item{
+          display: block;
+          width: 225px !important;
+          margin-right: 0;
+          flex: 0 0 calc(100%/1) !important;
+        }
+        .carousel-item.active{
+          display: flex !important;
+          justify-content: center !important;
+        }
+        .card{
+          position: relative;
+          width: 225px;
+          height: 219px;
+          border-bottom-left-radius: 10px;
+          border-bottom-right-radius: 10px;
+          border-top-left-radius: 10px;
+          border-top-right-radius: 10px;
+          margin-bottom: 16px;
+          margin-left: 0px;
+          margin-right: 8px;
+          margin-top: 16px;
+          box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.6);
+          border-color: #1b2839;
+          overflow: hidden;
+          .card-img-top{
+            background-color: #1b2839;
+            
+          }
+          .cardcover{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: absolute;
+            width: 225px;
+            height: 219px;
+            background-image: radial-gradient(115% 120% at 0% 0%, rgba(0, 0, 0, 0), rgb(40, 128, 166));
+            border-bottom-left-radius: 10px;
+            border-bottom-right-radius: 10px;
+            border-top-left-radius: 10px;
+            border-top-right-radius: 10px;
+            transition: 0.3s ease-in-out;
+            cursor: pointer;
+            .label1{
+              display: flex;
+              justify-content: center;
+              align-items: center;
+              line-height: 19px;
+              letter-spacing: 1.104px;
+              font-weight: 700;
+              font-family: "Motiva Sans", sans-serif;
+              background-color: rgb(255, 255, 255);
+              color: rgb(40, 129, 167);
+              border-bottom-left-radius: 4px;
+              border-bottom-right-radius: 4px;
+              border-top-left-radius: 4px;
+              border-top-right-radius: 4px;
+              width: 140px;
+              height: 31px;
+              font-size: 16px;
+            }
+            .label2{
+              display: flex;
+              justify-content: center;
+              align-items: center;
+              line-height: 19px;
+              letter-spacing: 1.104px;
+              font-weight: 700;
+              font-family: "Motiva Sans", sans-serif;
+              background-color: rgb(255, 255, 255);
+              color: rgb(40, 129, 167);
+              border-bottom-left-radius: 4px;
+              border-bottom-right-radius: 4px;
+              border-top-left-radius: 4px;
+              border-top-right-radius: 4px;
+              width: 80px;
+              height: 31px;
+              font-size: 16px;
+            }
+            .label3{
+              display: flex;
+              justify-content: center;
+              align-items: center;
+              line-height: 19px;
+              letter-spacing: 1.104px;
+              font-weight: 700;
+              font-family: "Motiva Sans", sans-serif;
+              background-color: rgb(255, 255, 255);
+              color: rgb(40, 129, 167);
+              border-bottom-left-radius: 4px;
+              border-bottom-right-radius: 4px;
+              border-top-left-radius: 4px;
+              border-top-right-radius: 4px;
+              width: 130px;
+              height: 31px;
+              font-size: 16px;
+            }
+            .label4{
+              display: flex;
+              justify-content: center;
+              align-items: center;
+              line-height: 19px;
+              letter-spacing: 1.104px;
+              font-weight: 700;
+              font-family: "Motiva Sans", sans-serif;
+              background-color: rgb(255, 255, 255);
+              color: rgb(40, 129, 167);
+              border-bottom-left-radius: 4px;
+              border-bottom-right-radius: 4px;
+              border-top-left-radius: 4px;
+              border-top-right-radius: 4px;
+              width: 100px;
+              height: 31px;
+              font-size: 16px;
+              
+            }
+
+          }
+        }
+      }
+    }
+  }
+  .cardcover:hover{
+    transform: translateY(60px);
+    opacity: 0.7;
+    
+    .cardcover{
+      
+      
+    }
+  }
+}
+}
